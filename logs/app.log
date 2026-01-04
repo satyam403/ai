@@ -1,0 +1,1407 @@
+2025-12-29 05:06:57,491 - app.config.database - INFO - MongoDB connection closed
+2025-12-29 05:08:55,671 - app.main - INFO -  Starting AI Office Monitoring System...
+2025-12-29 05:09:00,801 - app.main - INFO -  Shutting down...
+2025-12-29 05:09:00,801 - app.config.database - INFO - MongoDB connection closed
+2026-01-02 22:27:45,622 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-02 22:27:50,777 - app.main - INFO -  Shutting down...
+2026-01-02 22:27:50,777 - app.config.database - INFO - MongoDB connection closed
+2026-01-02 22:31:52,010 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-02 22:31:57,574 - app.main - INFO -  All services started
+2026-01-02 23:59:15,544 - app.main - INFO -  Shutting down...
+2026-01-02 23:59:15,576 - app.config.database - INFO - MongoDB connection closed
+2026-01-02 23:59:38,997 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-02 23:59:44,436 - app.main - INFO -  All services started
+2026-01-03 00:08:19,863 - app.main - INFO -  Shutting down...
+2026-01-03 00:08:19,904 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 00:08:23,392 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 00:08:28,697 - app.main - INFO -  All services started
+2026-01-03 00:10:44,517 - app.main - INFO -  Shutting down...
+2026-01-03 00:10:44,563 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 00:10:47,251 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 00:10:52,500 - app.main - INFO -  All services started
+2026-01-03 00:24:26,167 - app.main - INFO -  Shutting down...
+2026-01-03 00:24:26,197 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 00:24:28,697 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 00:24:33,899 - app.main - INFO -  All services started
+2026-01-03 00:30:03,220 - app.main - INFO -  Shutting down...
+2026-01-03 00:30:03,255 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 00:30:04,960 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 00:30:10,276 - app.main - INFO -  All services started
+2026-01-03 01:09:43,834 - app.main - INFO -  Shutting down...
+2026-01-03 01:09:43,866 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 01:14:42,606 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 01:14:48,043 - app.main - INFO -  All services started
+2026-01-03 01:16:05,578 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-03 01:16:55,437 - app.main - INFO -  Shutting down...
+2026-01-03 01:16:55,471 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 01:17:41,241 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 01:17:46,599 - app.main - INFO -  All services started
+2026-01-03 01:52:59,623 - app.main - INFO -  Shutting down...
+2026-01-03 01:52:59,656 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 01:53:01,613 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 01:53:07,032 - app.main - INFO -  All services started
+2026-01-03 01:55:35,240 - app.main - INFO -  Shutting down...
+2026-01-03 01:55:35,277 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 01:58:47,628 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 01:58:53,008 - app.main - INFO -  All services started
+2026-01-03 01:59:13,219 - app.main - INFO -  Shutting down...
+2026-01-03 01:59:13,251 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 01:59:16,663 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 01:59:21,896 - app.main - INFO -  All services started
+2026-01-03 02:07:56,593 - app.main - INFO -  Shutting down...
+2026-01-03 02:07:56,627 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:09:07,974 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:09:13,423 - app.main - INFO -  All services started
+2026-01-03 02:09:26,077 - app.main - INFO -  Shutting down...
+2026-01-03 02:09:26,128 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:09:29,305 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:09:34,621 - app.main - INFO -  All services started
+2026-01-03 02:24:00,076 - app.main - INFO -  Shutting down...
+2026-01-03 02:24:00,111 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:24:03,042 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:24:08,466 - app.main - INFO -  All services started
+2026-01-03 02:32:45,755 - app.main - INFO -  Shutting down...
+2026-01-03 02:32:45,790 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:32:48,301 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:32:53,678 - app.main - INFO -  All services started
+2026-01-03 02:54:05,599 - app.main - INFO -  Shutting down...
+2026-01-03 02:54:05,633 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:55:05,378 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:55:10,722 - app.main - INFO -  All services started
+2026-01-03 02:57:47,228 - app.main - INFO -  Shutting down...
+2026-01-03 02:57:47,261 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 02:57:49,004 - app.main - INFO -  Starting AI Office Monitoring System...
+2026-01-03 02:57:54,216 - app.main - INFO -  All services started
+2026-01-03 03:12:35,485 - app.main - INFO -  Shutting down...
+2026-01-03 03:12:35,521 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 03:15:08,891 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:15:14,286 - app.main - INFO - All services started
+2026-01-03 03:22:10,490 - app.main - INFO - Shutting down...
+2026-01-03 03:22:10,524 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 03:25:45,824 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:25:51,252 - app.main - INFO - All services started
+2026-01-03 03:26:15,986 - app.main - INFO - Shutting down...
+2026-01-03 03:26:16,021 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 03:31:18,264 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:31:23,953 - app.main - INFO - All services started
+2026-01-03 03:41:18,345 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:41:23,700 - app.main - INFO - All services started
+2026-01-03 03:47:00,343 - app.main - INFO - Shutting down...
+2026-01-03 03:47:00,378 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 03:52:16,677 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:52:21,938 - app.main - INFO - All services started
+2026-01-03 03:54:37,670 - app.main - INFO - Shutting down...
+2026-01-03 03:54:37,710 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 03:58:31,882 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 03:58:37,256 - app.main - INFO - All services started
+2026-01-03 04:03:10,807 - app.main - INFO - Shutting down...
+2026-01-03 04:03:10,836 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:03:12,746 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:03:18,179 - app.main - INFO - All services started
+2026-01-03 04:03:31,192 - app.main - INFO - Shutting down...
+2026-01-03 04:03:31,226 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:04:46,083 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:04:51,512 - app.main - INFO - All services started
+2026-01-03 04:09:12,916 - app.main - INFO - Shutting down...
+2026-01-03 04:09:12,952 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:14:17,388 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:14:22,734 - app.main - INFO - All services started
+2026-01-03 04:15:19,412 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,413 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,413 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,422 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,423 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,423 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,423 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,423 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,424 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,433 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,433 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,433 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,436 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,436 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:19,436 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:24,419 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:24,423 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(ZP5oxKohWZ 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 59260 typ prflx)
+2026-01-03 04:15:24,423 - aioice.ice - INFO - Connection(0) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 58557) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 59260)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,453 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:24,453 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:24,453 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:24,453 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:24,455 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(RzD0H7FJoa 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 59266 typ prflx)
+2026-01-03 04:15:24,455 - aioice.ice - INFO - Connection(3) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 58567) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 59266)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,455 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(HFjTKXKzkH 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 59268 typ prflx)
+2026-01-03 04:15:24,456 - aioice.ice - INFO - Connection(4) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 58570) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 59268)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,456 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(FT0IrWHEXr 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 59264 typ prflx)
+2026-01-03 04:15:24,457 - aioice.ice - INFO - Connection(2) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 58560) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 59264)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,457 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(PTJloVnGZE 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 59262 typ prflx)
+2026-01-03 04:15:24,458 - aioice.ice - INFO - Connection(1) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 58559) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 59262)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,496 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(1pOMnyBKwE 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 59260 typ prflx)
+2026-01-03 04:15:24,497 - aioice.ice - INFO - Connection(0) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 58558) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 59260)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,512 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(zT5RnaxheK 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 59266 typ prflx)
+2026-01-03 04:15:24,513 - aioice.ice - INFO - Connection(3) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 58571) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 59266)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,513 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(6Z3uCKX9Io 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 59268 typ prflx)
+2026-01-03 04:15:24,514 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(QR7qxIvxsQ 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 59264 typ prflx)
+2026-01-03 04:15:24,514 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(dC0GES4yJl 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 59262 typ prflx)
+2026-01-03 04:15:24,514 - aioice.ice - INFO - Connection(4) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 58572) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 59268)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,515 - aioice.ice - INFO - Connection(2) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 58563) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 59264)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,515 - aioice.ice - INFO - Connection(1) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 58562) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 59262)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,559 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(2jn18VuRuN 1 udp 1845501695 192.168.1.51 56736 typ prflx)
+2026-01-03 04:15:24,560 - aioice.ice - INFO - Connection(0) Check CandidatePair(('192.168.1.51', 58561) -> ('192.168.1.51', 56736)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,560 - aioice.ice - INFO - Connection(0) Check CandidatePair(('192.168.1.51', 58561) -> ('192.168.1.51', 56736)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:24,560 - aioice.ice - INFO - Connection(0) ICE completed
+2026-01-03 04:15:24,575 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(19EY3iefvu 1 udp 1845501695 192.168.1.51 59265 typ prflx)
+2026-01-03 04:15:24,576 - aioice.ice - INFO - Connection(3) Check CandidatePair(('192.168.1.51', 58573) -> ('192.168.1.51', 59265)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,578 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(xj0SkBgyGb 1 udp 1845501695 192.168.1.51 59267 typ prflx)
+2026-01-03 04:15:24,578 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(cnM7MsJq4d 1 udp 1845501695 192.168.1.51 59263 typ prflx)
+2026-01-03 04:15:24,578 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(X6XkTgFYSs 1 udp 1845501695 192.168.1.51 59261 typ prflx)
+2026-01-03 04:15:24,579 - aioice.ice - INFO - Connection(4) Check CandidatePair(('192.168.1.51', 58574) -> ('192.168.1.51', 59267)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,579 - aioice.ice - INFO - Connection(2) Check CandidatePair(('192.168.1.51', 58566) -> ('192.168.1.51', 59263)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,579 - aioice.ice - INFO - Connection(1) Check CandidatePair(('192.168.1.51', 58565) -> ('192.168.1.51', 59261)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:24,579 - aioice.ice - INFO - Connection(3) Check CandidatePair(('192.168.1.51', 58573) -> ('192.168.1.51', 59265)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:24,579 - aioice.ice - INFO - Connection(3) ICE completed
+2026-01-03 04:15:24,580 - aioice.ice - INFO - Connection(4) Check CandidatePair(('192.168.1.51', 58574) -> ('192.168.1.51', 59267)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:24,580 - aioice.ice - INFO - Connection(4) ICE completed
+2026-01-03 04:15:24,581 - aioice.ice - INFO - Connection(2) Check CandidatePair(('192.168.1.51', 58566) -> ('192.168.1.51', 59263)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:24,581 - aioice.ice - INFO - Connection(2) ICE completed
+2026-01-03 04:15:24,581 - aioice.ice - INFO - Connection(1) Check CandidatePair(('192.168.1.51', 58565) -> ('192.168.1.51', 59261)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:24,582 - aioice.ice - INFO - Connection(1) ICE completed
+2026-01-03 04:15:24,582 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:24,583 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:24,584 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:24,584 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:24,610 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:24,611 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:24,611 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:24,612 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:24,612 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:24,612 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:29,353 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:29,353 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:29,354 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:29,355 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:29,355 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:29,531 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,531 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,531 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,539 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,540 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,540 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,542 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,542 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,542 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,545 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,545 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,545 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,547 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,547 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:29,547 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:34,562 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:34,563 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:34,563 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:34,564 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:34,564 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:34,566 - aioice.ice - INFO - Connection(7) Discovered peer reflexive candidate Candidate(dS4QyhU75q 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56444 typ prflx)
+2026-01-03 04:15:34,567 - aioice.ice - INFO - Connection(7) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56452) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56444)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,567 - aioice.ice - INFO - Connection(9) Discovered peer reflexive candidate Candidate(VxZMXQShtL 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56448 typ prflx)
+2026-01-03 04:15:34,568 - aioice.ice - INFO - Connection(9) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56457) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56448)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,568 - aioice.ice - INFO - Connection(8) Discovered peer reflexive candidate Candidate(Tte3Kwn3L2 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56446 typ prflx)
+2026-01-03 04:15:34,568 - aioice.ice - INFO - Connection(8) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56455) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56446)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,569 - aioice.ice - INFO - Connection(6) Discovered peer reflexive candidate Candidate(hlQp2mTv4o 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56442 typ prflx)
+2026-01-03 04:15:34,569 - aioice.ice - INFO - Connection(6) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56451) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56442)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,570 - aioice.ice - INFO - Connection(5) Discovered peer reflexive candidate Candidate(aBpjd68bdX 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56440 typ prflx)
+2026-01-03 04:15:34,570 - aioice.ice - INFO - Connection(5) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56438) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56440)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,621 - aioice.ice - INFO - Connection(7) Discovered peer reflexive candidate Candidate(BG7RV8KMgE 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56444 typ prflx)
+2026-01-03 04:15:34,622 - aioice.ice - INFO - Connection(7) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56456) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56444)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,623 - aioice.ice - INFO - Connection(9) Discovered peer reflexive candidate Candidate(2sZmT4CmYs 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56448 typ prflx)
+2026-01-03 04:15:34,624 - aioice.ice - INFO - Connection(8) Discovered peer reflexive candidate Candidate(aknG9elCjA 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56446 typ prflx)
+2026-01-03 04:15:34,624 - aioice.ice - INFO - Connection(6) Discovered peer reflexive candidate Candidate(ZwEgubyzrB 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56442 typ prflx)
+2026-01-03 04:15:34,625 - aioice.ice - INFO - Connection(5) Discovered peer reflexive candidate Candidate(wyH7NDHXna 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56440 typ prflx)
+2026-01-03 04:15:34,625 - aioice.ice - INFO - Connection(9) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56461) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56448)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,626 - aioice.ice - INFO - Connection(8) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56459) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56446)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,626 - aioice.ice - INFO - Connection(6) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56454) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56442)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,626 - aioice.ice - INFO - Connection(5) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56449) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56440)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,701 - aioice.ice - INFO - Connection(7) Discovered peer reflexive candidate Candidate(WOwbbHDQs1 1 udp 1845501695 192.168.1.51 56443 typ prflx)
+2026-01-03 04:15:34,701 - aioice.ice - INFO - Connection(7) Check CandidatePair(('192.168.1.51', 56460) -> ('192.168.1.51', 56443)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,702 - aioice.ice - INFO - Connection(9) Discovered peer reflexive candidate Candidate(kD9ocddPlU 1 udp 1845501695 192.168.1.51 56447 typ prflx)
+2026-01-03 04:15:34,703 - aioice.ice - INFO - Connection(8) Discovered peer reflexive candidate Candidate(tdSMzW2vVy 1 udp 1845501695 192.168.1.51 56445 typ prflx)
+2026-01-03 04:15:34,703 - aioice.ice - INFO - Connection(6) Discovered peer reflexive candidate Candidate(cOJDbSU7sP 1 udp 1845501695 192.168.1.51 56441 typ prflx)
+2026-01-03 04:15:34,704 - aioice.ice - INFO - Connection(5) Discovered peer reflexive candidate Candidate(WK4mDutDz2 1 udp 1845501695 192.168.1.51 56439 typ prflx)
+2026-01-03 04:15:34,704 - aioice.ice - INFO - Connection(9) Check CandidatePair(('192.168.1.51', 56465) -> ('192.168.1.51', 56447)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,705 - aioice.ice - INFO - Connection(8) Check CandidatePair(('192.168.1.51', 56463) -> ('192.168.1.51', 56445)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,705 - aioice.ice - INFO - Connection(6) Check CandidatePair(('192.168.1.51', 56458) -> ('192.168.1.51', 56441)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,705 - aioice.ice - INFO - Connection(5) Check CandidatePair(('192.168.1.51', 56450) -> ('192.168.1.51', 56439)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:34,706 - aioice.ice - INFO - Connection(7) Check CandidatePair(('192.168.1.51', 56460) -> ('192.168.1.51', 56443)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:34,706 - aioice.ice - INFO - Connection(7) ICE completed
+2026-01-03 04:15:34,707 - aioice.ice - INFO - Connection(9) Check CandidatePair(('192.168.1.51', 56465) -> ('192.168.1.51', 56447)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:34,707 - aioice.ice - INFO - Connection(9) ICE completed
+2026-01-03 04:15:34,708 - aioice.ice - INFO - Connection(8) Check CandidatePair(('192.168.1.51', 56463) -> ('192.168.1.51', 56445)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:34,708 - aioice.ice - INFO - Connection(8) ICE completed
+2026-01-03 04:15:34,708 - aioice.ice - INFO - Connection(6) Check CandidatePair(('192.168.1.51', 56458) -> ('192.168.1.51', 56441)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:34,708 - aioice.ice - INFO - Connection(6) ICE completed
+2026-01-03 04:15:34,708 - aioice.ice - INFO - Connection(5) Check CandidatePair(('192.168.1.51', 56450) -> ('192.168.1.51', 56439)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:34,709 - aioice.ice - INFO - Connection(5) ICE completed
+2026-01-03 04:15:34,710 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:34,710 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:34,749 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:34,750 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:34,750 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:34,751 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:34,751 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:34,752 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:34,752 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:34,752 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:38,965 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:38,966 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:38,967 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:38,967 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:38,968 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:15:39,139 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,139 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,140 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,150 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,151 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,151 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,151 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,152 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,152 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,152 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,152 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,153 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,153 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,153 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:39,154 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:15:44,148 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:44,148 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:44,148 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:44,148 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:44,149 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:15:44,150 - aioice.ice - INFO - Connection(11) Discovered peer reflexive candidate Candidate(5BHQAPTpyA 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56275 typ prflx)
+2026-01-03 04:15:44,150 - aioice.ice - INFO - Connection(11) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56284) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56275)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,151 - aioice.ice - INFO - Connection(13) Discovered peer reflexive candidate Candidate(ZrqX77opdM 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56279 typ prflx)
+2026-01-03 04:15:44,151 - aioice.ice - INFO - Connection(13) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56286) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56279)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,152 - aioice.ice - INFO - Connection(14) Discovered peer reflexive candidate Candidate(sIMoZY4sUH 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56281 typ prflx)
+2026-01-03 04:15:44,152 - aioice.ice - INFO - Connection(14) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56287) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56281)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,153 - aioice.ice - INFO - Connection(12) Discovered peer reflexive candidate Candidate(0Vz63j5BNn 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56277 typ prflx)
+2026-01-03 04:15:44,153 - aioice.ice - INFO - Connection(12) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56285) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56277)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,154 - aioice.ice - INFO - Connection(10) Discovered peer reflexive candidate Candidate(rhTQDrqQu7 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56273 typ prflx)
+2026-01-03 04:15:44,154 - aioice.ice - INFO - Connection(10) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56282) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56273)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,199 - aioice.ice - INFO - Connection(11) Discovered peer reflexive candidate Candidate(ux85Ek8agq 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56275 typ prflx)
+2026-01-03 04:15:44,200 - aioice.ice - INFO - Connection(11) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56289) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56275)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,231 - aioice.ice - INFO - Connection(13) Discovered peer reflexive candidate Candidate(gfiMPUiFrc 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56279 typ prflx)
+2026-01-03 04:15:44,231 - aioice.ice - INFO - Connection(13) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56291) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56279)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,232 - aioice.ice - INFO - Connection(14) Discovered peer reflexive candidate Candidate(rfb0LQhK2K 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56281 typ prflx)
+2026-01-03 04:15:44,232 - aioice.ice - INFO - Connection(12) Discovered peer reflexive candidate Candidate(gqNYl5fxLm 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56277 typ prflx)
+2026-01-03 04:15:44,233 - aioice.ice - INFO - Connection(14) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56292) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56281)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,233 - aioice.ice - INFO - Connection(12) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56290) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56277)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,233 - aioice.ice - INFO - Connection(10) Discovered peer reflexive candidate Candidate(1mXo4TQspm 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56273 typ prflx)
+2026-01-03 04:15:44,233 - aioice.ice - INFO - Connection(10) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56283) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56273)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,278 - aioice.ice - INFO - Connection(11) Discovered peer reflexive candidate Candidate(S8SwluaC3B 1 udp 1845501695 192.168.1.51 56274 typ prflx)
+2026-01-03 04:15:44,278 - aioice.ice - INFO - Connection(11) Check CandidatePair(('192.168.1.51', 56294) -> ('192.168.1.51', 56274)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,279 - aioice.ice - INFO - Connection(11) Check CandidatePair(('192.168.1.51', 56294) -> ('192.168.1.51', 56274)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:44,279 - aioice.ice - INFO - Connection(11) ICE completed
+2026-01-03 04:15:44,293 - aioice.ice - INFO - Connection(13) Discovered peer reflexive candidate Candidate(iGxDg0GK1E 1 udp 1845501695 192.168.1.51 56278 typ prflx)
+2026-01-03 04:15:44,294 - aioice.ice - INFO - Connection(13) Check CandidatePair(('192.168.1.51', 56296) -> ('192.168.1.51', 56278)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,295 - aioice.ice - INFO - Connection(14) Discovered peer reflexive candidate Candidate(AO06JcZjcX 1 udp 1845501695 192.168.1.51 56280 typ prflx)
+2026-01-03 04:15:44,295 - aioice.ice - INFO - Connection(12) Discovered peer reflexive candidate Candidate(uYRgPbFMjK 1 udp 1845501695 192.168.1.51 56276 typ prflx)
+2026-01-03 04:15:44,295 - aioice.ice - INFO - Connection(10) Discovered peer reflexive candidate Candidate(b0fiUWNQqd 1 udp 1845501695 192.168.1.51 56272 typ prflx)
+2026-01-03 04:15:44,296 - aioice.ice - INFO - Connection(14) Check CandidatePair(('192.168.1.51', 56297) -> ('192.168.1.51', 56280)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,296 - aioice.ice - INFO - Connection(12) Check CandidatePair(('192.168.1.51', 56295) -> ('192.168.1.51', 56276)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,296 - aioice.ice - INFO - Connection(10) Check CandidatePair(('192.168.1.51', 56288) -> ('192.168.1.51', 56272)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:15:44,296 - aioice.ice - INFO - Connection(13) Check CandidatePair(('192.168.1.51', 56296) -> ('192.168.1.51', 56278)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:44,296 - aioice.ice - INFO - Connection(13) ICE completed
+2026-01-03 04:15:44,297 - aioice.ice - INFO - Connection(14) Check CandidatePair(('192.168.1.51', 56297) -> ('192.168.1.51', 56280)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:44,297 - aioice.ice - INFO - Connection(14) ICE completed
+2026-01-03 04:15:44,297 - aioice.ice - INFO - Connection(12) Check CandidatePair(('192.168.1.51', 56295) -> ('192.168.1.51', 56276)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:44,297 - aioice.ice - INFO - Connection(12) ICE completed
+2026-01-03 04:15:44,298 - aioice.ice - INFO - Connection(10) Check CandidatePair(('192.168.1.51', 56288) -> ('192.168.1.51', 56272)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:15:44,298 - aioice.ice - INFO - Connection(10) ICE completed
+2026-01-03 04:15:44,300 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:44,301 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:44,303 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:44,303 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:44,304 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:44,304 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:44,305 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:44,305 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:15:44,305 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:15:44,306 - aiortc.rtcrtpsender - WARNING - RTCRtpsender(video) Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 371, in _run_rtp
+    enc_frame = await self._next_encoded_frame(codec)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcrtpsender.py", line 298, in _next_encoded_frame
+    data = await self.__track.recv()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\alphaDeccon\productionbackend\app\services\webrtc_service.py", line 22, in recv
+    pts, time_base = await self.next_timestamp()
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\mediastreams.py", line 127, in next_timestamp
+    wait = self._start + (self._timestamp / VIDEO_CLOCK_RATE) - time.time()
+           ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'NoneType' and 'float'
+
+2026-01-03 04:17:09,279 - app.main - INFO - Shutting down...
+2026-01-03 04:17:09,313 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:17:09,316 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:17:09,317 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:17:09,317 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:17:09,317 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:17:09,318 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:17:09,740 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-381' coro=<RTCPeerConnection.close() running at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcpeerconnection.py:532> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-03 04:17:09,740 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-382' coro=<RTCPeerConnection.close() running at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcpeerconnection.py:532> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-03 04:17:09,741 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-383' coro=<RTCPeerConnection.close() running at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcpeerconnection.py:532> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-03 04:17:09,741 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-384' coro=<RTCPeerConnection.close() running at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcpeerconnection.py:532> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-03 04:17:09,741 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-385' coro=<RTCPeerConnection.close() running at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\aiortc\rtcpeerconnection.py:532> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+2026-01-03 04:17:09,741 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-408' coro=<WebRTCService.create_peer_connection.<locals>.on_connectionstatechange() running at C:\alphaDeccon\productionbackend\app\services\webrtc_service.py:69> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOEventEmitter._emit_run.<locals>.callback() at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyee\asyncio.py:97]>
+2026-01-03 04:17:09,742 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-409' coro=<WebRTCService.create_peer_connection.<locals>.on_connectionstatechange() running at C:\alphaDeccon\productionbackend\app\services\webrtc_service.py:69> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOEventEmitter._emit_run.<locals>.callback() at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyee\asyncio.py:97]>
+2026-01-03 04:17:09,742 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-410' coro=<WebRTCService.create_peer_connection.<locals>.on_connectionstatechange() running at C:\alphaDeccon\productionbackend\app\services\webrtc_service.py:69> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOEventEmitter._emit_run.<locals>.callback() at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyee\asyncio.py:97]>
+2026-01-03 04:17:09,742 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-411' coro=<WebRTCService.create_peer_connection.<locals>.on_connectionstatechange() running at C:\alphaDeccon\productionbackend\app\services\webrtc_service.py:69> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOEventEmitter._emit_run.<locals>.callback() at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyee\asyncio.py:97]>
+2026-01-03 04:17:09,742 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-412' coro=<WebRTCService.create_peer_connection.<locals>.on_connectionstatechange() running at C:\alphaDeccon\productionbackend\app\services\webrtc_service.py:69> wait_for=<Future pending cb=[Task.task_wakeup()]> cb=[AsyncIOEventEmitter._emit_run.<locals>.callback() at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyee\asyncio.py:97]>
+2026-01-03 04:17:11,869 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:17:17,411 - app.main - INFO - All services started
+2026-01-03 04:17:26,284 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:26,288 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:26,291 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:26,292 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:26,300 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:26,301 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:26,302 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,302 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,303 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,304 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:26,305 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:26,308 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:26,308 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:26,310 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,311 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,311 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,314 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,314 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,314 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,316 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,317 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,317 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,319 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,319 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:26,319 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,068 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:29,069 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,074 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:29,075 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,077 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,078 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,078 - aioice.ice - INFO - Connection(5) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,079 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:29,080 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,081 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:29,082 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,084 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:29,085 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,090 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,090 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,091 - aioice.ice - INFO - Connection(6) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,093 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,093 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,094 - aioice.ice - INFO - Connection(7) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,097 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,097 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,097 - aioice.ice - INFO - Connection(8) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,101 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,102 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,102 - aioice.ice - INFO - Connection(9) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,671 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:29,672 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,676 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:29,676 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,678 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,678 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,678 - aioice.ice - INFO - Connection(10) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,679 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:29,679 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,681 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:29,681 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,683 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:29,683 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,687 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,688 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,688 - aioice.ice - INFO - Connection(11) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,690 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,690 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,691 - aioice.ice - INFO - Connection(12) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,693 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,693 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,693 - aioice.ice - INFO - Connection(13) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,695 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,696 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,696 - aioice.ice - INFO - Connection(14) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,845 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:29,845 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,850 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:29,851 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,852 - aioice.ice - INFO - Connection(15) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,853 - aioice.ice - INFO - Connection(15) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,853 - aioice.ice - INFO - Connection(15) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,853 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:29,854 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,855 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:29,855 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,857 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:29,858 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:29,863 - aioice.ice - INFO - Connection(16) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,863 - aioice.ice - INFO - Connection(16) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,864 - aioice.ice - INFO - Connection(16) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,866 - aioice.ice - INFO - Connection(17) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,866 - aioice.ice - INFO - Connection(17) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,867 - aioice.ice - INFO - Connection(17) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,869 - aioice.ice - INFO - Connection(18) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,869 - aioice.ice - INFO - Connection(18) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,869 - aioice.ice - INFO - Connection(18) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,874 - aioice.ice - INFO - Connection(19) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,874 - aioice.ice - INFO - Connection(19) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:29,875 - aioice.ice - INFO - Connection(19) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,041 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:30,042 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,046 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:30,046 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,048 - aioice.ice - INFO - Connection(20) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,048 - aioice.ice - INFO - Connection(20) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,049 - aioice.ice - INFO - Connection(20) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,049 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:30,050 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,051 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:30,052 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,053 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:30,054 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,057 - aioice.ice - INFO - Connection(21) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,057 - aioice.ice - INFO - Connection(21) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,058 - aioice.ice - INFO - Connection(21) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,060 - aioice.ice - INFO - Connection(22) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,061 - aioice.ice - INFO - Connection(22) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,061 - aioice.ice - INFO - Connection(22) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,063 - aioice.ice - INFO - Connection(23) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,063 - aioice.ice - INFO - Connection(23) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,064 - aioice.ice - INFO - Connection(23) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,066 - aioice.ice - INFO - Connection(24) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,066 - aioice.ice - INFO - Connection(24) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,066 - aioice.ice - INFO - Connection(24) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,242 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:30,243 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,247 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:30,248 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,250 - aioice.ice - INFO - Connection(25) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,250 - aioice.ice - INFO - Connection(25) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,250 - aioice.ice - INFO - Connection(25) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,251 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:30,251 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,253 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:30,253 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,255 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:30,255 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,259 - aioice.ice - INFO - Connection(26) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,260 - aioice.ice - INFO - Connection(26) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,260 - aioice.ice - INFO - Connection(26) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,262 - aioice.ice - INFO - Connection(27) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,262 - aioice.ice - INFO - Connection(27) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,263 - aioice.ice - INFO - Connection(27) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,265 - aioice.ice - INFO - Connection(28) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,265 - aioice.ice - INFO - Connection(28) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,265 - aioice.ice - INFO - Connection(28) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,267 - aioice.ice - INFO - Connection(29) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,267 - aioice.ice - INFO - Connection(29) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,267 - aioice.ice - INFO - Connection(29) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,369 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:30,370 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,374 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:17:30,374 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,376 - aioice.ice - INFO - Connection(30) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,376 - aioice.ice - INFO - Connection(30) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,377 - aioice.ice - INFO - Connection(30) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,377 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:30,378 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,401 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:30,401 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,403 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:30,403 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:17:30,407 - aioice.ice - INFO - Connection(31) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,407 - aioice.ice - INFO - Connection(31) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,407 - aioice.ice - INFO - Connection(31) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,410 - aioice.ice - INFO - Connection(32) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,410 - aioice.ice - INFO - Connection(32) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,410 - aioice.ice - INFO - Connection(32) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,412 - aioice.ice - INFO - Connection(33) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,412 - aioice.ice - INFO - Connection(33) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,413 - aioice.ice - INFO - Connection(33) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,415 - aioice.ice - INFO - Connection(34) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,415 - aioice.ice - INFO - Connection(34) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:30,415 - aioice.ice - INFO - Connection(34) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:17:31,316 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:31,317 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:31,318 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:31,319 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:31,319 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:31,320 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:31,320 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:31,320 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:31,321 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,081 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,083 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,084 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,085 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,086 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,086 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,087 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,087 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,087 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,088 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,088 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,088 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,088 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,088 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,089 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,719 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,720 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,721 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,722 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,723 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,724 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,724 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,725 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,725 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,726 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,726 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,726 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,727 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,727 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,727 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,877 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,878 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,879 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,880 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,881 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:34,881 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,882 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,882 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,882 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,882 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,883 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,883 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,883 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:34,883 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:34,884 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,067 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,068 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,068 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,068 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,069 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,069 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,069 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,069 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,069 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,070 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,257 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,258 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,259 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,260 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,260 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,261 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,261 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,261 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,261 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,262 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,417 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,419 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,421 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,422 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,423 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:17:35,424 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,424 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,425 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,425 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,425 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,425 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,425 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,426 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,426 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:17:35,426 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:17:35,427 - aioice.ice - INFO - Connection(30) Discovered peer reflexive candidate Candidate(Gvck0GLmh3 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56469 typ prflx)
+2026-01-03 04:17:35,427 - aioice.ice - INFO - Connection(30) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56478) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56469)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,428 - aioice.ice - INFO - Connection(32) Discovered peer reflexive candidate Candidate(D1GY6SEW5I 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56473 typ prflx)
+2026-01-03 04:17:35,428 - aioice.ice - INFO - Connection(32) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56482) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56473)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,429 - aioice.ice - INFO - Connection(34) Discovered peer reflexive candidate Candidate(mnCxRrS6sA 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56477 typ prflx)
+2026-01-03 04:17:35,429 - aioice.ice - INFO - Connection(34) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56487) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56477)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,429 - aioice.ice - INFO - Connection(33) Discovered peer reflexive candidate Candidate(0JzxNEIDPi 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56475 typ prflx)
+2026-01-03 04:17:35,429 - aioice.ice - INFO - Connection(33) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56485) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56475)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,430 - aioice.ice - INFO - Connection(31) Discovered peer reflexive candidate Candidate(jvqXhPHPZu 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 56471 typ prflx)
+2026-01-03 04:17:35,431 - aioice.ice - INFO - Connection(31) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56481) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 56471)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,480 - aioice.ice - INFO - Connection(30) Discovered peer reflexive candidate Candidate(qiq4KursSZ 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56469 typ prflx)
+2026-01-03 04:17:35,481 - aioice.ice - INFO - Connection(30) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56479) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56469)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,481 - aioice.ice - INFO - Connection(32) Discovered peer reflexive candidate Candidate(dQp9dLKZOK 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56473 typ prflx)
+2026-01-03 04:17:35,481 - aioice.ice - INFO - Connection(34) Discovered peer reflexive candidate Candidate(DZIRUN9SSr 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56477 typ prflx)
+2026-01-03 04:17:35,482 - aioice.ice - INFO - Connection(33) Discovered peer reflexive candidate Candidate(UuES5vWGa6 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56475 typ prflx)
+2026-01-03 04:17:35,482 - aioice.ice - INFO - Connection(31) Discovered peer reflexive candidate Candidate(AlHHuXGjuQ 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 56471 typ prflx)
+2026-01-03 04:17:35,482 - aioice.ice - INFO - Connection(32) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56486) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56473)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,482 - aioice.ice - INFO - Connection(34) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56491) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56477)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,482 - aioice.ice - INFO - Connection(33) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56489) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56475)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,483 - aioice.ice - INFO - Connection(31) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56484) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 56471)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,544 - aioice.ice - INFO - Connection(30) Discovered peer reflexive candidate Candidate(vCOzRd6uNz 1 udp 1845501695 192.168.1.51 56468 typ prflx)
+2026-01-03 04:17:35,544 - aioice.ice - INFO - Connection(30) Check CandidatePair(('192.168.1.51', 56480) -> ('192.168.1.51', 56468)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,545 - aioice.ice - INFO - Connection(32) Discovered peer reflexive candidate Candidate(krsw16Mf69 1 udp 1845501695 192.168.1.51 56472 typ prflx)
+2026-01-03 04:17:35,545 - aioice.ice - INFO - Connection(34) Discovered peer reflexive candidate Candidate(N4G1frdPLy 1 udp 1845501695 192.168.1.51 56476 typ prflx)
+2026-01-03 04:17:35,546 - aioice.ice - INFO - Connection(33) Discovered peer reflexive candidate Candidate(iQ2Bu2PysY 1 udp 1845501695 192.168.1.51 56474 typ prflx)
+2026-01-03 04:17:35,546 - aioice.ice - INFO - Connection(31) Discovered peer reflexive candidate Candidate(553cBUDYmD 1 udp 1845501695 192.168.1.51 56470 typ prflx)
+2026-01-03 04:17:35,546 - aioice.ice - INFO - Connection(32) Check CandidatePair(('192.168.1.51', 56490) -> ('192.168.1.51', 56472)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,546 - aioice.ice - INFO - Connection(34) Check CandidatePair(('192.168.1.51', 56495) -> ('192.168.1.51', 56476)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,547 - aioice.ice - INFO - Connection(33) Check CandidatePair(('192.168.1.51', 56493) -> ('192.168.1.51', 56474)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,547 - aioice.ice - INFO - Connection(31) Check CandidatePair(('192.168.1.51', 56488) -> ('192.168.1.51', 56470)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:35,547 - aioice.ice - INFO - Connection(30) Check CandidatePair(('192.168.1.51', 56480) -> ('192.168.1.51', 56468)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:35,547 - aioice.ice - INFO - Connection(30) ICE completed
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(32) Check CandidatePair(('192.168.1.51', 56490) -> ('192.168.1.51', 56472)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(32) ICE completed
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(34) Check CandidatePair(('192.168.1.51', 56495) -> ('192.168.1.51', 56476)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(34) ICE completed
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(33) Check CandidatePair(('192.168.1.51', 56493) -> ('192.168.1.51', 56474)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:35,548 - aioice.ice - INFO - Connection(33) ICE completed
+2026-01-03 04:17:35,552 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:17:35,552 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:17:35,552 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:17:35,553 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:17:35,553 - aioice.ice - INFO - Connection(31) Check CandidatePair(('192.168.1.51', 56488) -> ('192.168.1.51', 56470)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:35,553 - aioice.ice - INFO - Connection(31) ICE completed
+2026-01-03 04:17:35,555 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:17:35,555 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:17:38,207 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:17:38,208 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:17:38,208 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:17:40,244 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:17:40,245 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:17:42,346 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:17:42,347 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:17:45,397 - aioice.ice - INFO - Connection(30) Discovered peer reflexive candidate Candidate(XBzxMkMxLS 1 udp 1845501695 172.17.240.1 56468 typ prflx)
+2026-01-03 04:17:45,398 - aioice.ice - INFO - Connection(32) Discovered peer reflexive candidate Candidate(5dcxn2JOji 1 udp 1845501695 172.17.240.1 56472 typ prflx)
+2026-01-03 04:17:45,399 - aioice.ice - INFO - Connection(34) Discovered peer reflexive candidate Candidate(LRYTh08eUy 1 udp 1845501695 172.17.240.1 56476 typ prflx)
+2026-01-03 04:17:45,399 - aioice.ice - INFO - Connection(33) Discovered peer reflexive candidate Candidate(zzGWK1MsUs 1 udp 1845501695 172.17.240.1 56474 typ prflx)
+2026-01-03 04:17:45,400 - aioice.ice - INFO - Connection(31) Discovered peer reflexive candidate Candidate(Yn5hzMXBWT 1 udp 1845501695 172.17.240.1 56470 typ prflx)
+2026-01-03 04:17:45,401 - aioice.ice - INFO - Connection(32) Check CandidatePair(('172.17.240.1', 56494) -> ('172.17.240.1', 56472)) State.WAITING -> State.FAILED
+2026-01-03 04:17:45,599 - aioice.ice - INFO - Connection(30) Check CandidatePair(('172.17.240.1', 56483) -> ('172.17.240.1', 56468)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:45,599 - aioice.ice - INFO - Connection(32) Check CandidatePair(('172.17.240.1', 56494) -> ('172.17.240.1', 56472)) State.FAILED -> State.IN_PROGRESS
+2026-01-03 04:17:45,600 - aioice.ice - INFO - Connection(34) Check CandidatePair(('172.17.240.1', 56497) -> ('172.17.240.1', 56476)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:45,601 - aioice.ice - INFO - Connection(33) Check CandidatePair(('172.17.240.1', 56496) -> ('172.17.240.1', 56474)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:45,601 - aioice.ice - INFO - Connection(31) Check CandidatePair(('172.17.240.1', 56492) -> ('172.17.240.1', 56470)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:17:46,206 - aioice.ice - INFO - Connection(30) Check CandidatePair(('172.17.240.1', 56483) -> ('172.17.240.1', 56468)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:46,247 - aioice.ice - INFO - Connection(32) Check CandidatePair(('172.17.240.1', 56494) -> ('172.17.240.1', 56472)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:46,248 - aioice.ice - INFO - Connection(34) Check CandidatePair(('172.17.240.1', 56497) -> ('172.17.240.1', 56476)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:46,248 - aioice.ice - INFO - Connection(33) Check CandidatePair(('172.17.240.1', 56496) -> ('172.17.240.1', 56474)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:46,249 - aioice.ice - INFO - Connection(31) Check CandidatePair(('172.17.240.1', 56492) -> ('172.17.240.1', 56470)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:17:46,882 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:17:46,882 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:18:00,516 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main, reconnecting...
+2026-01-03 04:18:04,679 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main, reconnecting...
+2026-01-03 04:18:12,929 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main, reconnecting...
+2026-01-03 04:18:17,684 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main, reconnecting...
+2026-01-03 04:18:23,177 - aioice.ice - INFO - Connection(30) Consent to send expired
+2026-01-03 04:18:23,361 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:18:23,491 - aioice.ice - INFO - Connection(33) Consent to send expired
+2026-01-03 04:18:23,616 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:18:23,616 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:18:23,616 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:18:23,678 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:18:23,806 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:18:23,806 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:18:23,806 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:18:23,999 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:18:28,962 - aioice.ice - INFO - Connection(32) Consent to send expired
+2026-01-03 04:18:28,963 - aioice.ice - INFO - Connection(34) Consent to send expired
+2026-01-03 04:18:28,987 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:18:29,022 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:18:29,070 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:18:29,071 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:18:29,071 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:18:29,071 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:18:29,071 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:18:29,072 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:18:36,807 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:18:44,194 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:18:54,863 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:19:07,822 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:19:13,939 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:19:26,419 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:19:45,144 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:01,944 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:08,150 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:13,935 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:20,414 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:25,938 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:20:34,844 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:21:06,537 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:21:14,558 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:21:20,276 - app.services.webrtc_service - WARNING - Failed to read from rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main, reconnecting...
+2026-01-03 04:21:25,897 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:21:25,898 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:21:25,898 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:21:25,898 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:21:25,946 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:21:25,947 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:25,950 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:21:25,950 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:25,951 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:21:25,952 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:25,953 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:21:25,955 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:25,958 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:21:25,959 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:25,960 - aioice.ice - INFO - Connection(35) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,960 - aioice.ice - INFO - Connection(35) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,960 - aioice.ice - INFO - Connection(35) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,963 - aioice.ice - INFO - Connection(36) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,963 - aioice.ice - INFO - Connection(36) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,964 - aioice.ice - INFO - Connection(36) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,966 - aioice.ice - INFO - Connection(37) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,966 - aioice.ice - INFO - Connection(37) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,966 - aioice.ice - INFO - Connection(37) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,968 - aioice.ice - INFO - Connection(38) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,968 - aioice.ice - INFO - Connection(38) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,969 - aioice.ice - INFO - Connection(38) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,971 - aioice.ice - INFO - Connection(39) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,971 - aioice.ice - INFO - Connection(39) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:25,971 - aioice.ice - INFO - Connection(39) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:26,881 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:21:26,881 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:26,885 - aioice.ice - INFO - Connection(40) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:26,885 - aioice.ice - INFO - Connection(40) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:26,885 - aioice.ice - INFO - Connection(40) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:30,982 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:30,984 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:30,986 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:30,987 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:30,989 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:30,990 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:30,990 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:30,991 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:30,991 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:30,991 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:30,991 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:30,992 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:30,992 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:30,992 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:30,992 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:30,993 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:21:30,993 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:30,994 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:21:30,995 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:30,996 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:21:30,996 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:30,997 - app.services.webrtc_service - INFO - Creating WebRTC connection for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:21:30,998 - app.services.webrtc_service - INFO - Adding video track
+2026-01-03 04:21:31,007 - aioice.ice - INFO - Connection(41) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,007 - aioice.ice - INFO - Connection(41) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,008 - aioice.ice - INFO - Connection(41) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,008 - aioice.ice - INFO - Connection(42) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,008 - aioice.ice - INFO - Connection(42) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,008 - aioice.ice - INFO - Connection(42) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,008 - aioice.ice - INFO - Connection(43) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,009 - aioice.ice - INFO - Connection(43) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,009 - aioice.ice - INFO - Connection(43) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,009 - aioice.ice - INFO - Connection(44) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,009 - aioice.ice - INFO - Connection(44) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,009 - aioice.ice - INFO - Connection(44) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:21:31,883 - app.services.webrtc_service - INFO - WebRTC connection setup complete
+2026-01-03 04:21:31,884 - app.services.webrtc_service - INFO - ICE connection state: checking
+2026-01-03 04:21:31,884 - app.services.webrtc_service - INFO - Connection state: connecting
+2026-01-03 04:21:31,886 - aioice.ice - INFO - Connection(40) Discovered peer reflexive candidate Candidate(FbXnfCmIFI 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 55273 typ prflx)
+2026-01-03 04:21:31,887 - aioice.ice - INFO - Connection(40) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 55282) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 55273)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:21:31,965 - aioice.ice - INFO - Connection(40) Discovered peer reflexive candidate Candidate(ORQIV0eP0p 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 55273 typ prflx)
+2026-01-03 04:21:31,965 - aioice.ice - INFO - Connection(40) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 55283) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 55273)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:21:32,028 - aioice.ice - INFO - Connection(40) Discovered peer reflexive candidate Candidate(JSO64qrwZB 1 udp 1845501695 192.168.1.51 55272 typ prflx)
+2026-01-03 04:21:32,029 - aioice.ice - INFO - Connection(40) Check CandidatePair(('192.168.1.51', 55284) -> ('192.168.1.51', 55272)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:21:32,029 - aioice.ice - INFO - Connection(40) Check CandidatePair(('192.168.1.51', 55284) -> ('192.168.1.51', 55272)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:21:32,030 - aioice.ice - INFO - Connection(40) ICE completed
+2026-01-03 04:21:32,059 - app.services.webrtc_service - INFO - ICE connection state: completed
+2026-01-03 04:21:32,061 - app.services.webrtc_service - INFO - Connection state: connected
+2026-01-03 04:21:32,062 - app.services.webrtc_service - INFO - Opening RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:21:35,212 - aioice.ice - INFO - Connection(40) Discovered peer reflexive candidate Candidate(dn0E5vK0af 1 udp 1845501695 172.17.240.1 55272 typ prflx)
+2026-01-03 04:21:35,213 - aioice.ice - INFO - Connection(40) Check CandidatePair(('172.17.240.1', 55285) -> ('172.17.240.1', 55272)) State.WAITING -> State.FAILED
+2026-01-03 04:21:35,213 - aioice.ice - INFO - Connection(40) Check CandidatePair(('172.17.240.1', 55285) -> ('172.17.240.1', 55272)) State.FAILED -> State.IN_PROGRESS
+2026-01-03 04:21:35,388 - app.services.webrtc_service - INFO - Released RTSP stream: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:21:35,400 - app.main - INFO - Shutting down...
+2026-01-03 04:21:35,433 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:21:35,458 - app.services.webrtc_service - INFO - ICE connection state: closed
+2026-01-03 04:21:35,458 - app.services.webrtc_service - INFO - Connection state: closed
+2026-01-03 04:21:35,459 - app.services.webrtc_service - INFO - WebRTC connection closed
+2026-01-03 04:21:38,654 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:21:44,087 - app.main - INFO - All services started
+2026-01-03 04:22:06,971 - app.services.webrtc_service - INFO - Creating WebRTC for CAM-01: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:06,976 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:06,976 - app.services.webrtc_service - INFO - Started capture thread for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:06,982 - app.services.webrtc_service - INFO - Creating WebRTC for CAM-02: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:22:06,983 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:22:06,983 - app.services.webrtc_service - INFO - Started capture thread for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:22:06,984 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,985 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,985 - aioice.ice - INFO - Connection(0) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,985 - app.services.webrtc_service - INFO - Creating WebRTC for CAM-03: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:22:06,986 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:22:06,986 - app.services.webrtc_service - INFO - Started capture thread for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:22:06,987 - app.services.webrtc_service - INFO - Creating WebRTC for CAM-05: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:22:06,988 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:22:06,988 - app.services.webrtc_service - INFO - Started capture thread for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:22:06,990 - app.services.webrtc_service - INFO - Creating WebRTC for CAM-06: rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:22:06,990 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:22:06,990 - app.services.webrtc_service - INFO - Started capture thread for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:22:06,994 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,994 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,995 - aioice.ice - INFO - Connection(1) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,997 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,997 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,997 - aioice.ice - INFO - Connection(2) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:06,999 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:07,000 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:07,000 - aioice.ice - INFO - Connection(3) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:07,002 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.22.187 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:07,002 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.251.97 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:07,002 - aioice.ice - INFO - Connection(4) Could not bind to 169.254.244.244 - [WinError 10049] The requested address is not valid in its context
+2026-01-03 04:22:12,024 - app.services.webrtc_service - INFO - [CAM-05] WebRTC ready
+2026-01-03 04:22:12,025 - app.services.webrtc_service - INFO - [CAM-01] WebRTC ready
+2026-01-03 04:22:12,025 - app.services.webrtc_service - INFO - [CAM-06] WebRTC ready
+2026-01-03 04:22:12,026 - app.services.webrtc_service - INFO - [CAM-02] WebRTC ready
+2026-01-03 04:22:12,026 - app.services.webrtc_service - INFO - [CAM-03] WebRTC ready
+2026-01-03 04:22:12,027 - app.services.webrtc_service - INFO - [CAM-05] Connection state: connecting
+2026-01-03 04:22:12,027 - app.services.webrtc_service - INFO - [CAM-01] Connection state: connecting
+2026-01-03 04:22:12,027 - app.services.webrtc_service - INFO - [CAM-06] Connection state: connecting
+2026-01-03 04:22:12,028 - app.services.webrtc_service - INFO - [CAM-02] Connection state: connecting
+2026-01-03 04:22:12,028 - app.services.webrtc_service - INFO - [CAM-03] Connection state: connecting
+2026-01-03 04:22:12,029 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(Sw5NArj2V2 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 53435 typ prflx)
+2026-01-03 04:22:12,029 - aioice.ice - INFO - Connection(3) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 51415) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 53435)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,030 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(FjLFoYS2Ac 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 53429 typ prflx)
+2026-01-03 04:22:12,030 - aioice.ice - INFO - Connection(0) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 51408) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 53429)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,031 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(Xt4MJA8At0 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 53437 typ prflx)
+2026-01-03 04:22:12,031 - aioice.ice - INFO - Connection(4) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 51417) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 53437)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,032 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(S190VLqUuy 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 53431 typ prflx)
+2026-01-03 04:22:12,032 - aioice.ice - INFO - Connection(1) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 51411) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 53431)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,033 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(QhG6yI9Eq7 1 udp 1845504255 2401:4900:1c22:6826:458:5100:fdff:e6c0 53433 typ prflx)
+2026-01-03 04:22:12,033 - aioice.ice - INFO - Connection(2) Check CandidatePair(('2401:4900:1c22:6826:458:5100:fdff:e6c0', 51412) -> ('2401:4900:1c22:6826:458:5100:fdff:e6c0', 53433)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,106 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(5cXWiWOmyM 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 53435 typ prflx)
+2026-01-03 04:22:12,107 - aioice.ice - INFO - Connection(3) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 51419) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 53435)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,107 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(6x7JlP9w3E 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 53429 typ prflx)
+2026-01-03 04:22:12,107 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(sbfzLA1tOa 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 53437 typ prflx)
+2026-01-03 04:22:12,108 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(Pe361XYBH6 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 53431 typ prflx)
+2026-01-03 04:22:12,108 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(PDNqouswtc 1 udp 1845504255 2401:4900:1c22:6826:39a6:8187:db4f:30a8 53433 typ prflx)
+2026-01-03 04:22:12,108 - aioice.ice - INFO - Connection(0) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 51409) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 53429)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,108 - aioice.ice - INFO - Connection(4) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 51421) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 53437)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,108 - aioice.ice - INFO - Connection(1) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 51414) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 53431)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,109 - aioice.ice - INFO - Connection(2) Check CandidatePair(('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 51416) -> ('2401:4900:1c22:6826:39a6:8187:db4f:30a8', 53433)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,183 - aioice.ice - INFO - Connection(3) Discovered peer reflexive candidate Candidate(mvV7WOBOwD 1 udp 1845501695 192.168.1.51 53434 typ prflx)
+2026-01-03 04:22:12,183 - aioice.ice - INFO - Connection(3) Check CandidatePair(('192.168.1.51', 51423) -> ('192.168.1.51', 53434)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,184 - aioice.ice - INFO - Connection(0) Discovered peer reflexive candidate Candidate(st1Ez2kttj 1 udp 1845501695 192.168.1.51 53428 typ prflx)
+2026-01-03 04:22:12,184 - aioice.ice - INFO - Connection(4) Discovered peer reflexive candidate Candidate(4QttUieuh4 1 udp 1845501695 192.168.1.51 53436 typ prflx)
+2026-01-03 04:22:12,184 - aioice.ice - INFO - Connection(1) Discovered peer reflexive candidate Candidate(jjJQuEQdka 1 udp 1845501695 192.168.1.51 53430 typ prflx)
+2026-01-03 04:22:12,185 - aioice.ice - INFO - Connection(2) Discovered peer reflexive candidate Candidate(g4u1Jg515l 1 udp 1845501695 192.168.1.51 53432 typ prflx)
+2026-01-03 04:22:12,185 - aioice.ice - INFO - Connection(0) Check CandidatePair(('192.168.1.51', 51410) -> ('192.168.1.51', 53428)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,185 - aioice.ice - INFO - Connection(4) Check CandidatePair(('192.168.1.51', 51425) -> ('192.168.1.51', 53436)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,185 - aioice.ice - INFO - Connection(1) Check CandidatePair(('192.168.1.51', 51418) -> ('192.168.1.51', 53430)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,185 - aioice.ice - INFO - Connection(2) Check CandidatePair(('192.168.1.51', 51420) -> ('192.168.1.51', 53432)) State.WAITING -> State.IN_PROGRESS
+2026-01-03 04:22:12,186 - aioice.ice - INFO - Connection(3) Check CandidatePair(('192.168.1.51', 51423) -> ('192.168.1.51', 53434)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:22:12,186 - aioice.ice - INFO - Connection(3) ICE completed
+2026-01-03 04:22:12,186 - aioice.ice - INFO - Connection(0) Check CandidatePair(('192.168.1.51', 51410) -> ('192.168.1.51', 53428)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:22:12,186 - aioice.ice - INFO - Connection(0) ICE completed
+2026-01-03 04:22:12,186 - aioice.ice - INFO - Connection(4) Check CandidatePair(('192.168.1.51', 51425) -> ('192.168.1.51', 53436)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:22:12,187 - aioice.ice - INFO - Connection(4) ICE completed
+2026-01-03 04:22:12,187 - aioice.ice - INFO - Connection(1) Check CandidatePair(('192.168.1.51', 51418) -> ('192.168.1.51', 53430)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:22:12,187 - aioice.ice - INFO - Connection(1) ICE completed
+2026-01-03 04:22:12,187 - aioice.ice - INFO - Connection(2) Check CandidatePair(('192.168.1.51', 51420) -> ('192.168.1.51', 53432)) State.IN_PROGRESS -> State.SUCCEEDED
+2026-01-03 04:22:12,187 - aioice.ice - INFO - Connection(2) ICE completed
+2026-01-03 04:22:12,218 - app.services.webrtc_service - INFO - [CAM-05] Connection state: connected
+2026-01-03 04:22:12,219 - app.services.webrtc_service - INFO - [CAM-02] Connection state: connected
+2026-01-03 04:22:12,219 - app.services.webrtc_service - INFO - [CAM-01] Connection state: connected
+2026-01-03 04:22:12,220 - app.services.webrtc_service - INFO - [CAM-06] Connection state: connected
+2026-01-03 04:22:12,224 - app.services.webrtc_service - INFO - [CAM-03] Connection state: connected
+2026-01-03 04:22:15,113 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:15,652 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:19,004 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:19,545 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:22:21,513 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:22,176 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:25,300 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:25,838 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:22:27,115 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:27,650 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:29,249 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:29,789 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:22:45,177 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:45,728 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:22:49,338 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:49,872 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:22:55,176 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:55,737 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:22:57,782 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:22:58,327 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:23:00,189 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:00,915 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:23:01,289 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:01,831 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:13,371 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:13,921 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:19,338 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:19,882 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:19,898 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:23:20,429 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:23:21,307 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:21,358 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:21,845 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:23:21,897 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:27,338 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:27,871 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:23:31,373 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:31,925 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:23:35,298 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:35,362 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:35,831 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:23:35,912 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:23:41,420 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:41,422 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:41,961 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:41,965 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:23:45,584 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:46,118 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:23:51,451 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:51,985 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:53,944 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:54,684 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:23:59,400 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:23:59,938 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:24:03,597 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:03,993 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:04,163 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:24:04,535 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:24:05,309 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:05,847 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:24:10,156 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:10,724 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:24:29,472 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:29,845 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:30,012 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:24:30,375 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:24:33,617 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:34,151 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:24:35,849 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:36,389 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:24:49,659 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:50,210 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:24:53,716 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:53,742 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:53,997 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:24:54,264 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:24:54,310 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:24:54,534 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:24:59,766 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:00,301 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:25:04,052 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:04,595 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:25:09,752 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:10,288 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:25:12,177 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:12,933 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:25:18,038 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:18,582 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:25:23,655 - app.services.webrtc_service - WARNING - Frame read failed, reconnecting...
+2026-01-03 04:25:24,186 - app.services.webrtc_service - INFO - Connecting to rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:25:32,916 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:25:32,927 - app.services.webrtc_service - INFO - [CAM-01] Connection state: closed
+2026-01-03 04:25:32,927 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:25:33,046 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:25:33,113 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:25:33,140 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:25:33,214 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:25:33,216 - app.services.webrtc_service - INFO - [CAM-03] Connection state: closed
+2026-01-03 04:25:33,217 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:25:33,217 - app.services.webrtc_service - INFO - [CAM-05] Connection state: closed
+2026-01-03 04:25:33,217 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:25:33,217 - app.services.webrtc_service - INFO - [CAM-06] Connection state: closed
+2026-01-03 04:25:33,217 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:25:33,218 - app.services.webrtc_service - INFO - [CAM-02] Connection state: closed
+2026-01-03 04:25:33,218 - app.services.webrtc_service - INFO - Stopped capture for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:25:33,219 - app.services.webrtc_service - INFO - [CAM-01] Connection closed
+2026-01-03 04:25:33,219 - app.services.webrtc_service - INFO - [CAM-03] Connection closed
+2026-01-03 04:25:33,219 - app.services.webrtc_service - INFO - [CAM-05] Connection closed
+2026-01-03 04:25:33,220 - app.services.webrtc_service - INFO - [CAM-06] Connection closed
+2026-01-03 04:25:33,220 - app.services.webrtc_service - INFO - [CAM-02] Connection closed
+2026-01-03 04:26:01,766 - app.main - INFO - Shutting down...
+2026-01-03 04:26:01,799 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:27:16,105 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:27:21,483 - app.main - INFO - All services started
+2026-01-03 04:30:34,789 - asyncio - ERROR - Exception in callback BaseProactorEventLoop._start_serving.<locals>.loop(<_OverlappedF....51', 55663))>) at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py:840
+handle: <Handle BaseProactorEventLoop._start_serving.<locals>.loop(<_OverlappedF....51', 55663))>) at C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py:840>
+Traceback (most recent call last):
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 855, in loop
+    self._make_socket_transport(
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 646, in _make_socket_transport
+    return _ProactorSocketTransport(self, sock, protocol, waiter,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 612, in __init__
+    super().__init__(loop, sock, protocol, waiter, extra, server)
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 189, in __init__
+    super().__init__(loop, sock, protocol, waiter, extra, server)
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 334, in __init__
+    super().__init__(*args, **kw)
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\proactor_events.py", line 66, in __init__
+    self._server._attach()
+  File "C:\Users\Gurpreet Marok\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 295, in _attach
+    assert self._sockets is not None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+2026-01-03 04:30:37,748 - app.main - INFO - Shutting down...
+2026-01-03 04:30:37,783 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:30:40,635 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:30:45,937 - app.main - INFO - All services started
+2026-01-03 04:32:13,901 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:32:13,902 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:32:13,902 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:32:13,902 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:32:13,902 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:33:44,986 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:33:44,988 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:33:44,988 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:33:44,989 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:33:44,990 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:33:45,115 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:33:45,115 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:33:45,116 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:33:45,116 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:33:45,116 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:35:12,971 - app.main - INFO - Shutting down...
+2026-01-03 04:35:13,007 - app.config.database - INFO - MongoDB connection closed
+2026-01-03 04:35:13,008 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:35:13,009 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:35:13,009 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:35:13,009 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:35:13,009 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:37:56,844 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 04:38:02,202 - app.main - INFO - All services started
+2026-01-03 04:38:07,988 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:38:07,988 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:38:07,992 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:38:07,993 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:38:07,993 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:39:41,021 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:39:41,022 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:39:41,022 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:39:41,023 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:39:41,023 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:39:41,049 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:39:41,053 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:39:41,053 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:39:41,054 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:39:41,054 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:41:00,661 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:41:00,666 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:41:00,666 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:41:00,666 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:41:00,667 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 04:41:00,682 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 04:41:00,686 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 04:41:00,687 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 04:41:00,687 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 04:41:00,687 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 04:42:36,147 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_04_main
+2026-01-03 21:45:09,572 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-03 21:45:15,246 - app.main - INFO - All services started
+2026-01-03 21:45:48,254 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 21:45:48,470 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 21:45:48,484 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 21:46:00,601 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 21:48:08,704 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 21:48:08,714 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 21:48:08,723 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 21:48:08,723 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 21:48:10,486 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main
+2026-01-03 21:48:10,486 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main
+2026-01-03 21:48:10,487 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main
+2026-01-03 21:48:10,487 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main
+2026-01-03 21:48:10,487 - app.api.endpoints.cameras - INFO - FFmpeg started for rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main
+2026-01-03 22:14:24,150 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 22:14:24,151 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 22:14:24,152 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 22:14:24,152 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-03 22:14:24,153 - app.api.endpoints.cameras - INFO - FFmpeg process closed
+2026-01-04 02:13:56,921 - app.main - INFO - Shutting down...
+2026-01-04 02:13:56,954 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 02:14:50,579 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 02:14:55,955 - app.main - INFO - All services started
+2026-01-04 02:19:54,954 - app.main - INFO - Shutting down...
+2026-01-04 02:19:54,985 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:04:15,990 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:04:21,480 - app.main - INFO - All services started
+2026-01-04 03:06:45,872 - app.main - INFO - Shutting down...
+2026-01-04 03:06:45,909 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:06:48,663 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:06:54,115 - app.main - INFO - All services started
+2026-01-04 03:14:59,224 - app.main - INFO - Shutting down...
+2026-01-04 03:14:59,258 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:16:29,237 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:16:34,667 - app.main - INFO - All services started
+2026-01-04 03:17:47,709 - app.main - INFO - Shutting down...
+2026-01-04 03:17:47,742 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:17:50,050 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:17:56,025 - app.main - INFO - All services started
+2026-01-04 03:18:46,345 - app.main - INFO - Shutting down...
+2026-01-04 03:18:46,377 - app.config.database - INFO - MongoDB async connection closed
+2026-01-04 03:18:46,379 - app.config.database - INFO - MongoDB sync connection closed
+2026-01-04 03:18:48,574 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:18:54,338 - app.main - INFO - All services started
+2026-01-04 03:20:36,009 - app.main - INFO - Shutting down...
+2026-01-04 03:20:36,040 - app.config.database - INFO - MongoDB async connection closed
+2026-01-04 03:20:36,041 - app.config.database - INFO - MongoDB sync connection closed
+2026-01-04 03:20:38,795 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:20:44,722 - app.main - INFO - All services started
+2026-01-04 03:23:22,139 - app.main - INFO - Shutting down...
+2026-01-04 03:23:22,171 - app.config.database - INFO - MongoDB async connection closed
+2026-01-04 03:23:22,172 - app.config.database - INFO - MongoDB sync connection closed
+2026-01-04 03:23:47,154 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:23:52,886 - app.main - INFO - All services started
+2026-01-04 03:25:06,382 - app.main - INFO - Shutting down...
+2026-01-04 03:25:06,414 - app.config.database - INFO - MongoDB async connection closed
+2026-01-04 03:25:06,414 - app.config.database - INFO - MongoDB sync connection closed
+2026-01-04 03:28:06,351 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:28:11,711 - app.main - INFO - All services started
+2026-01-04 03:29:33,111 - app.main - INFO - Shutting down...
+2026-01-04 03:29:33,141 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:30:09,932 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:30:15,271 - app.main - INFO - All services started
+2026-01-04 03:33:13,311 - app.main - INFO - Shutting down...
+2026-01-04 03:33:13,348 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 03:33:15,190 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 03:33:20,600 - app.main - INFO - All services started
+2026-01-04 04:59:00,229 - app.main - INFO - Shutting down...
+2026-01-04 04:59:00,259 - app.config.database - INFO - MongoDB connection closed
+2026-01-04 21:15:45,530 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-04 21:15:50,998 - app.main - INFO - All services started
+2026-01-04 22:39:35,464 - app.main - INFO - Shutting down...
+2026-01-04 22:39:35,493 - app.config.database - INFO - MongoDB connection closed

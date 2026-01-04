@@ -1,0 +1,56 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGODB_URL=mongodb+srv://admin_db_user:OpJ9aCK7zWhEAdUk@cluster0.cstw6my.mongodb.net/?appName=Cluster0
+      - MQTT_BROKER=mqtt
+      - FRIGATE_URL=http://frigate:5000
+      - DEEPSTACK_URL=http://deepstack:5000
+    depends_on:
+      - mongodb
+      - mqtt
+      - frigate
+      - deepstack
+    restart: unless-stopped
+
+  mongodb:
+    image: mongo:6.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    restart: unless-stopped
+
+  mqtt:
+    image: eclipse-mosquitto:2.0
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf
+    restart: unless-stopped
+
+  frigate:
+    image: blakeblackshear/frigate:stable
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./frigate.yml:/config/config.yml
+      - frigate_media:/media/frigate
+    restart: unless-stopped
+
+  deepstack:
+    image: deepquestai/deepstack
+    ports:
+      - "80:5000"
+    environment:
+      - VISION-FACE=True
+      - API-KEY=your_deepstack_key
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+  frigate_media:
