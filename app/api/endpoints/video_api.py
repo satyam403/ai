@@ -1,21 +1,21 @@
 """
-VIDEO API MODULE (IMPORT-ONLY)
-- CUDA + TensorRT
-- Motion-gated AI
-- Ultra-low latency MJPEG
-- RTSP restream (MediaMTX)
-NO app.run(), NO port
+VIDEO API MODULE (FASTAPI)
+- CUDA / TensorRT ready
+- Motion gated
+- MJPEG
+- MediaMTX restream
+RUNS INSIDE main FastAPI APP
 """
 
 import cv2
 import time
 import threading
-import numpy as np
-from flask import Flask, Response, jsonify
-from flask_cors import CORS
 from collections import defaultdict
 
-# ================== CONFIG ==================
+from fastapi import APIRouter
+from fastapi.responses import StreamingResponse, JSONResponse
+
+# ================= CONFIG =================
 
 CAMERAS = {
     1: "rtsp://user:pass@192.168.1.58:554/h264Preview_01_main",
@@ -26,31 +26,17 @@ FPS = 25
 MOTION_AREA = 5000
 JPEG_QUALITY = 75
 
-MEDIA_MTX_RTSP = "rtsp://localhost:8554"  # MediaMTX already running
+MEDIA_MTX_RTSP = "rtsp://localhost:8554"
 
-# ================== APP ==================
-
-video_app = Flask(__name__)
-CORS(video_app)
+# ================= STATE =================
 
 frames = {}
 locks = defaultdict(threading.Lock)
 camera_status = {}
 
-# ================== TENSORRT (SAFE STUB – PLUG YOUR ENGINE) ==================
+router = APIRouter(prefix="/video", tags=["Video"])
 
-class TRTDetector:
-    def __init__(self, engine_path="models/yolov5s.trt"):
-        self.engine_path = engine_path
-        # assume engine already loaded elsewhere if needed
-
-    def detect(self, frame):
-        # return [(x,y,w,h), ...] when integrated
-        return []
-
-DETECTOR = TRTDetector()
-
-# ================== MOTION ==================
+# ================= MOTION =================
 
 def motion_detect(prev_gray, gray):
     if prev_gray is None:
@@ -59,7 +45,7 @@ def motion_detect(prev_gray, gray):
     _, th = cv2.threshold(diff, 25, 255, cv2.THRESH_BINARY)
     return cv2.countNonZero(th) > MOTION_AREA
 
-# ================== CAMERA WORKER ==================
+# ================= CAMERA WORKER =================
 
 def camera_worker(cam_id, rtsp_url):
     cap = cv2.VideoCapture(rtsp_url, cv2.CAP_FFMPEG)
@@ -80,9 +66,8 @@ def camera_worker(cam_id, rtsp_url):
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
 
         if motion_detect(prev_gray, gray):
-            boxes = DETECTOR.detect(frame)
-            for (x, y, w, h) in boxes:
-                cv2.rectangle(frame, (x, y), (x+w, y+h), (0, 255, 0), 2)
+            cv2.putText(frame, "MOTION", (10, 50),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0,255,255), 2)
 
         prev_gray = gray
 
@@ -94,7 +79,7 @@ def camera_worker(cam_id, rtsp_url):
 
         camera_status[cam_id] = "active"
 
-# ================== MJPEG STREAM ==================
+# ================= MJPEG =================
 
 def mjpeg_stream(cam_id):
     while True:
@@ -119,7 +104,7 @@ def mjpeg_stream(cam_id):
         )
         time.sleep(1 / FPS)
 
-# ================== RTSP RESTREAM (MediaMTX) ==================
+# ================= MEDIA MTX RESTREAM =================
 
 def restream_to_mediatx(cam_id):
     out = cv2.VideoWriter(
@@ -135,20 +120,20 @@ def restream_to_mediatx(cam_id):
             out.write(frame)
         time.sleep(0.01)
 
-# ================== API ROUTES ==================
+# ================= ROUTES =================
 
-@video_app.route("/api/v1/cameras/<int:cam_id>/live")
-def live(cam_id):
-    return Response(
+@router.get("/cameras/{cam_id}/live")
+def live(cam_id: int):
+    return StreamingResponse(
         mjpeg_stream(cam_id),
-        mimetype="multipart/x-mixed-replace; boundary=frame"
+        media_type="multipart/x-mixed-replace; boundary=frame"
     )
 
-@video_app.route("/api/v1/cameras/status")
+@router.get("/cameras/status")
 def status():
-    return jsonify(camera_status)
+    return JSONResponse(camera_status)
 
-# ================== BOOT (CALL FROM MAIN) ==================
+# ================= BOOT =================
 
 def start_video_backend():
     for cam_id, url in CAMERAS.items():
@@ -163,6 +148,3 @@ def start_video_backend():
             args=(cam_id,),
             daemon=True
         ).start()
-
-# EXPORTS
-__all__ = ["video_app", "start_video_backend"]

@@ -1,6 +1,13 @@
-from fastapi import APIRouter
+from fastapi import APIRouter,HTTPException
 from ...config.settings import settings
 from ...config.database import get_database
+
+
+
+from app.core.camera_config import CAMERAS
+import subprocess, os
+
+
 router = APIRouter()
 
 @router.get("/comms/mqtt/status")
@@ -24,3 +31,4 @@ async def get_frigate_status():
             "cameras_active": 16
         }
     }
+

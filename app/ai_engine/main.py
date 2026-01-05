@@ -1,190 +1,149 @@
 import cv2
 import time
 import threading
-from redis import Redis
+import traceback
 
-from detector import TRTDetector
-from bytetrack import ByteTracker
-from face_recognizer import FaceRecognizer
-from rules_engine import RulesEngine
-from redis_queue import emit_event   # 🔥 AI → Redis → Backend
+from .detector import TRTDetector
+from .face_recognizer import FaceRecognizer
+from .rules_engine import RulesEngine
+from .redis_queue import emit_event
 
-# ======================================================
-# ⚙️ CONFIG
-# ======================================================
 
-PERSON_CONF_THRESHOLD = 0.45
-PHONE_CONF_THRESHOLD  = 0.40
+class AIEngine(threading.Thread):
+    """
+    One AIEngine instance = One Camera
+    Thread based (safe for 16 cameras)
+    """
 
-ENTRY_CONFIRM_TIME = 2.0
-EXIT_TIMEOUT       = 8.0
-PHONE_MIN_DURATION = 2.0
+    def __init__(self, rtsp_url: str, camera_id: str):
+        super().__init__(daemon=True)
 
-TRACK_IOU_THRESHOLD = 0.3
-TRACK_MAX_AGE       = 30
+        self.rtsp_url = rtsp_url
+        self.camera_id = camera_id
 
-FACE_CHECK_INTERVAL_FRAMES = 15
+        # -------------------------------
+        # AI MODULES (LOAD ONCE)
+        # -------------------------------
+        self.detector = TRTDetector()   # ✅ path handled inside detector
+        self.face_recognizer = FaceRecognizer()
+        self.rules_engine = RulesEngine()
 
-FRAME_SLEEP = 0.003
-FRAME_SIZE = (640, 360)
+        # -------------------------------
+        # VIDEO
+        # -------------------------------
+        self.cap = None
+        self.running = True
+        self.reconnect_delay = 1
 
-# ======================================================
-# 🎥 CAMERAS
-# ======================================================
+        # track-id counter (stable)
+        self.track_seq = 0
 
-CAMERAS = [
-    {"id": "CAM-01", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main"},
-    {"id": "CAM-02", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main"},
-    {"id": "CAM-03", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main"},
-    {"id": "CAM-04", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_04_main"},
-    {"id": "CAM-05", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main"},
-    {"id": "CAM-06", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main"},
-    {"id": "CAM-07", "url": "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_07_main"},
-]
+    # -------------------------------------------------
+    # CAMERA CONNECT
+    # -------------------------------------------------
+    def _connect_camera(self):
+        if self.cap:
+            try:
+                self.cap.release()
+            except Exception:
+                pass
 
-# ======================================================
-# 🔥 GLOBAL INIT (ONCE)
-# ======================================================
+        self.cap = cv2.VideoCapture(self.rtsp_url, cv2.CAP_FFMPEG)
+        self.cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
 
-detector = TRTDetector("yolov8m.onnx")
-face_recognizer = FaceRecognizer()
-rules_engine = RulesEngine(exit_timeout=EXIT_TIMEOUT)
+    # -------------------------------------------------
+    # MAIN LOOP
+    # -------------------------------------------------
+    def run(self):
+        print(f"[AIEngine] 🚀 Starting camera {self.camera_id}")
+        self._connect_camera()
 
-redis = Redis(host="localhost", port=6379, decode_responses=True)
+        while self.running:
+            try:
+                ret, frame = self.cap.read()
 
-# ======================================================
-# 🧠 UTILS
-# ======================================================
+                if not ret or frame is None:
+                    print(f"[AIEngine] ⚠️ Reconnecting {self.camera_id}")
+                    time.sleep(self.reconnect_delay)
+                    self._connect_camera()
+                    continue
 
-def phone_inside_person(phone_box, person_box):
-    px1, py1, px2, py2 = person_box
-    x1, y1, x2, y2 = phone_box
-    return x1 > px1 and y1 > py1 and x2 < px2 and y2 < py2
+                # -------------------------------
+                # YOLO DETECTION
+                # -------------------------------
+                persons, phones = self.detector.infer(frame)
 
-# ======================================================
-# 🎥 CAMERA WORKER
-# ======================================================
+                h, w, _ = frame.shape
 
-def camera_worker(cam):
-    cap = cv2.VideoCapture(cam["url"], cv2.CAP_FFMPEG)
-    cap.set(cv2.CAP_PROP_BUFFERSIZE, 1)
+                # -------------------------------
+                # PROCESS EACH PERSON
+                # -------------------------------
+                for box in persons:
+                    self.track_seq += 1
+                    tid = f"{self.camera_id}_{self.track_seq}"
 
-    tracker = ByteTracker(
-        iou=TRACK_IOU_THRESHOLD,
-        max_age=TRACK_MAX_AGE
-    )
+                    x1, y1, x2, y2 = box
+                    x1, y1 = max(0, x1), max(0, y1)
+                    x2, y2 = min(w, x2), min(h, y2)
 
-    # 🔁 reset redis counters
-    redis.hset(f"cam:{cam['id']}", mapping={"inside": 0, "phone": 0})
+                    if x2 <= x1 or y2 <= y1:
+                        continue  # ❌ invalid crop
 
-    track_to_person = {}
-    track_first_seen = {}
-    phone_timers = {}
+                    face_crop = frame[y1:y2, x1:x2]
+                    if face_crop.size == 0:
+                        continue
 
-    frame_count = 0
+                    person_id = self.face_recognizer.identify(face_crop)
+                    if not person_id:
+                        person_id = "unknown"
 
-    while True:
-        ret, frame = cap.read()
-        if not ret:
-            time.sleep(1)
-            continue
+                    # 🔥 phone overlap check (proper)
+                    phone_present = False
+                    for px1, py1, px2, py2 in phones:
+                        if px1 < x2 and px2 > x1 and py1 < y2 and py2 > y1:
+                            phone_present = True
+                            break
 
-        frame = cv2.resize(frame, FRAME_SIZE)
-        frame_count += 1
-        now = time.time()
+                    event = self.rules_engine.update(
+                        tid=tid,
+                        person=person_id,
+                        phone=phone_present,
+                    )
 
-        persons, phones = detector.infer(frame)
-        tracks = tracker.update(persons)
+                    if event:
+                        emit_event({
+                            "camera": self.camera_id,
+                            "person": person_id,
+                            **event
+                        })
 
-        for track_id, bbox in tracks:
-            x1, y1, x2, y2 = bbox
-
-            # ---------------- ENTRY CONFIRM ----------------
-            if track_id not in track_first_seen:
-                track_first_seen[track_id] = now
-                continue
-
-            if now - track_first_seen[track_id] < ENTRY_CONFIRM_TIME:
-                continue
-
-            # ---------------- FACE RECOGNITION ----------------
-            if (
-                track_id not in track_to_person
-                and frame_count % FACE_CHECK_INTERVAL_FRAMES == 0
-            ):
-                crop = frame[y1:y2, x1:x2]
-                pid, confidence = face_recognizer.identify(crop)
-
-                # 🔥 FACE EVENT (KNOWN / UNKNOWN)
-                emit_event({
-                    "type": "face",
-                    "employee_id": pid,
-                    "confidence": confidence,
-                    "camera_id": cam["id"]
-                })
-
-                if pid:
-                    track_to_person[track_id] = pid
-
-                    # 🔥 ENTRY REDIS + EVENT
-                    redis.hincrby(f"cam:{cam['id']}", "inside", 1)
-
+                # -------------------------------
+                # CLEANUP EXIT EVENTS
+                # -------------------------------
+                exits = self.rules_engine.cleanup()
+                for e in exits:
                     emit_event({
-                        "type": "attendance_entry",
-                        "employee_id": pid,
-                        "camera_id": cam["id"]
+                        "camera": self.camera_id,
+                        **e
                     })
 
-            # ---------------- PHONE DETECTION ----------------
-            phone_detected = any(
-                phone_inside_person(p, bbox) for p in phones
-            )
+            except Exception:
+                print(f"[AIEngine ERROR] {self.camera_id}")
+                traceback.print_exc()
+                time.sleep(0.5)
 
-            if phone_detected:
-                if track_id not in phone_timers:
-                    phone_timers[track_id] = now
-                elif now - phone_timers[track_id] >= PHONE_MIN_DURATION:
-                    redis.hincrby(f"cam:{cam['id']}", "phone", 1)
+        # -------------------------------------------------
+        # SHUTDOWN
+        # -------------------------------------------------
+        try:
+            self.cap.release()
+        except Exception:
+            pass
 
-                    emit_event({
-                        "type": "phone_usage",
-                        "employee_id": track_to_person.get(track_id),
-                        "camera_id": cam["id"]
-                    })
+        print(f"[AIEngine] 🛑 Stopped camera {self.camera_id}")
 
-                    phone_timers[track_id] = now + 999
-            else:
-                phone_timers.pop(track_id, None)
-
-        # ---------------- EXIT CLEANUP ----------------
-        for evt in rules_engine.cleanup():
-            pid = evt.get("person")
-
-            redis.hincrby(f"cam:{cam['id']}", "inside", -1)
-
-            emit_event({
-                "type": "attendance_exit",
-                "employee_id": pid,
-                "camera_id": cam["id"],
-                "duration": evt.get("duration", 0)
-            })
-
-        time.sleep(FRAME_SLEEP)
-
-# ======================================================
-# 🚀 START AI ENGINE
-# ======================================================
-
-def start_office_ai_monitor(cameras=CAMERAS):
-    print("🚀 Office AI Engine started (FULL REALTIME MODE)")
-
-    for cam in cameras:
-        t = threading.Thread(
-            target=camera_worker,
-            args=(cam,),
-            daemon=True
-        )
-        t.start()
-        time.sleep(0.3)
-
-    return True
+    # -------------------------------------------------
+    # STOP ENGINE
+    # -------------------------------------------------
+    def stop(self):
+        self.running = False

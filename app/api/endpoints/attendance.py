@@ -2,7 +2,7 @@ from fastapi import APIRouter, Depends,Query
 from typing import Optional
 from datetime import datetime, timedelta
 from motor.motor_asyncio import AsyncIOMotorDatabase
-
+from app.core.live_stream import broadcast
 
 from typing import Optional
 
@@ -86,8 +86,12 @@ async def get_attendance_trends(
     pipeline = [
         {
             "$match": {
-                "date": {"$gte": start_date, "$lte": end_date}
-            }
+    "date": {
+        "$gte": start_date.strftime("%Y-%m-%d"),
+        "$lte": end_date.strftime("%Y-%m-%d")
+    }
+}
+
         },
         {
             "$group": {
@@ -154,6 +158,10 @@ async def get_reports_summary(db = Depends(get_database)):
         "status": "absent"
     })
 
+    await broadcast("attendance", {
+        "summary": summary_data
+    })
+
     return {
         "totalEmployees": total_employees,
         "presentToday": present_today,
@@ -177,8 +185,12 @@ async def get_time_spent_report(
     pipeline = [
         {
             "$match": {
-                "date": {"$gte": start_date, "$lte": end_date}
-            }
+    "date": {
+        "$gte": start_date.strftime("%Y-%m-%d"),
+        "$lte": end_date.strftime("%Y-%m-%d")
+    }
+}
+
         },
         {
             "$group": {
@@ -214,8 +226,12 @@ async def camera_activity_report(
     pipeline = [
         {
             "$match": {
-                "timestamp": {"$gte": start_date, "$lte": end_date}
-            }
+    "date": {
+        "$gte": start_date.strftime("%Y-%m-%d"),
+        "$lte": end_date.strftime("%Y-%m-%d")
+    }
+}
+
         },
         {
             "$group": {

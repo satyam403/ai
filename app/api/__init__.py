@@ -9,11 +9,10 @@ from .endpoints import (
     alerts,
     reports,
     comms,
-    authentication,   # auth
+    authentication,
     settings,
     live,
-              # 👈 ADD THIS
- 
+    video_api,   # ✅ ADDED
 )
 
 api_router = APIRouter()
@@ -35,3 +34,6 @@ api_router.include_router(alerts.router, tags=["Alerts"])
 api_router.include_router(reports.router, tags=["Reports"])
 api_router.include_router(comms.router, tags=["Communications"])
 api_router.include_router(live.router, tags=["Live"])
+
+# 🎥 VIDEO (MJPEG / MediaMTX RESTREAM)
+api_router.include_router(video_api.router, tags=["Video"])

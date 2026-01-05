@@ -1,10 +1,10 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from contextlib import asynccontextmanager
 import logging
 import sys
 import threading
+
 from .config.settings import settings
 from .config.database import db
 from .services.mqtt_service import mqtt_service
@@ -12,64 +12,33 @@ from .services.frigate_service import frigate_service
 from .services.deepstack_service import deepstack_service
 from .api import api_router
 from .core.logging import setup_logging
-from fastapi.middleware.wsgi import WSGIMiddleware
-from app.endpoints.video_api import video_app, start_video_backend
+from app.api.endpoints.video_api import start_video_backend
+
 sys.stdout.reconfigure(encoding="utf-8")
-
-
-
-
 
 setup_logging()
 logger = logging.getLogger(__name__)
 
-def start_ai_engine_thread(rtsp_url, camera_id):
-    """Separate thread mein AI engine chalaao"""
-    from ai_engine.main import AIEngine
-    engine = AIEngine(rtsp_url, camera_id)
-    engine.start()
-
-start_video_backend()
-
-# mount Flask video app
-app.mount(
-    "/video",
-    WSGIMiddleware(video_app)
-)
-
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    logger.info("Starting AI Office Monitoring System...")
-    try:
-        await db.connect_db()
-        mqtt_service.connect()
-        await frigate_service.init_session()
-        await deepstack_service.init_session()
-        logger.info("All services started")
-        yield
-    finally:
-        logger.info("Shutting down...")
-        await db.close_db()
-        mqtt_service.disconnect()
-        await frigate_service.close_session()
-        await deepstack_service.close_session()
-
-
-# ✅ APP CREATE FIRST
+# ------------------------------------------------
+# 1️⃣ APP CREATE — SABSE PEHLE
+# ------------------------------------------------
 app = FastAPI(
     title=settings.APP_NAME,
     version=settings.APP_VERSION,
-    lifespan=lifespan
 )
 
-# ✅ THEN MOUNT STATIC FILES
+# ------------------------------------------------
+# 2️⃣ STATIC FILES (AB APP EXIST KARTA HAI)
+# ------------------------------------------------
 app.mount(
     "/streams",
     StaticFiles(directory="app/streams"),
     name="streams"
 )
 
-# ✅ MIDDLEWARE
+# ------------------------------------------------
+# 3️⃣ MIDDLEWARE
+# ------------------------------------------------
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins_list,
@@ -77,28 +46,68 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# ------------------------------------------------
+# 4️⃣ AI ENGINE THREAD
+# ------------------------------------------------
+def start_ai_engine_thread(rtsp_url, camera_id):
+    from app.ai_engine.main import AIEngine
+    engine = AIEngine(rtsp_url, camera_id)
+    engine.start()
+
+# ------------------------------------------------
+# 5️⃣ STARTUP EVENT (YAHI VIDEO START HOGA)
+# ------------------------------------------------
 @app.on_event("startup")
 async def startup():
+    logger.info("Starting AI Office Monitoring System...")
+
     await db.connect_db()
-    
-    # AI Engines start (separate threads)
+    mqtt_service.connect()
+    await frigate_service.init_session()
+    await deepstack_service.init_session()
+
+    # 🎥 VIDEO BACKEND
+    start_video_backend()
+
     cameras = [
-        {'id': 'camera_1', 'rtsp_url': 'rtsp://localhost:8554/camera1'},
-        {'id': 'camera_2', 'rtsp_url': 'rtsp://localhost:8554/camera2'}
+        {'id': 'camera_1', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_main'},
+        {'id': 'camera_2', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_main'},
+        {'id': 'camera_3', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_main'},
+        {'id': 'camera_4', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_04_main'},
+        {'id': 'camera_5', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_main'},
+        {'id': 'camera_6', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_main'},
+        {'id': 'camera_7', 'rtsp_url': 'rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_07_main'},
     ]
-    
+
     for cam in cameras:
-        thread = threading.Thread(
+        threading.Thread(
             target=start_ai_engine_thread,
             args=(cam['rtsp_url'], cam['id']),
             daemon=True
-        )
-        thread.start()
-print("✅ All changes integrated!")
-# ✅ ROUTERS
+        ).start()
+
+    logger.info("All services started")
+
+# ------------------------------------------------
+# 6️⃣ SHUTDOWN
+# ------------------------------------------------
+@app.on_event("shutdown")
+async def shutdown():
+    logger.info("Shutting down...")
+    await db.close_db()
+    mqtt_service.disconnect()
+    await frigate_service.close_session()
+    await deepstack_service.close_session()
+
+# ------------------------------------------------
+# 7️⃣ ROUTERS
+# ------------------------------------------------
 app.include_router(api_router, prefix=settings.API_V1_PREFIX)
 
-
+# ------------------------------------------------
+# 8️⃣ HEALTH
+# ------------------------------------------------
 @app.get("/health")
 async def health_check():
     return {
@@ -110,7 +119,6 @@ async def health_check():
         }
     }
 
-
 @app.get("/")
 async def root():
     return {
@@ -119,7 +127,9 @@ async def root():
         "docs": "/docs"
     }
 
-
+# ------------------------------------------------
+# 9️⃣ RUN
+# ------------------------------------------------
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(

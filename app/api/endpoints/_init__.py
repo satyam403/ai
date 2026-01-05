@@ -9,7 +9,8 @@ from . import (
     reports,
     comms,
     authentication,   # 👈 ADD
-    settings          # 👈 ADD
+    settings,
+    live          # 👈 ADD
 )
 
 __all__ = [
@@ -23,5 +24,6 @@ __all__ = [
     "reports",
     "comms",
     "authentication",
-    "settings"
+    "settings",
+    "live",
 ]

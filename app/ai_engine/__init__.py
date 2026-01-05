@@ -1,1 +1,1 @@
-"""AI Engine for Camera Analytics with MongoDB"""
+# ai_engine package

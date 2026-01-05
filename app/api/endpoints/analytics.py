@@ -2,9 +2,11 @@ from fastapi import APIRouter, Depends, Query
 from typing import Optional
 from datetime import datetime, timedelta
 from motor.motor_asyncio import AsyncIOMotorDatabase
-
+from app.core.live_stream import broadcast
 from ...config.database import get_database
-
+from fastapi.responses import StreamingResponse
+import json
+from app.core.live_stream import register_client, unregister_client
 router = APIRouter()
 
 
@@ -22,6 +24,7 @@ def format_time(dt: Optional[datetime]) -> Optional[str]:
         return None
     return dt.strftime("%I:%M %p")
 
+await broadcast("detections", detections)
 
 # --------------------------------------------------
 # 📌 ATTENDANCE LIST
@@ -308,3 +311,19 @@ async def live_detections(
         "count": len(results),
         "data": results,
     }
+@router.get("/live/stream")
+async def live_stream():
+
+    async def event_generator():
+        queue = await register_client()
+        try:
+            while True:
+                data = await queue.get()
+                yield f"data: {json.dumps(data)}\n\n"
+        finally:
+            await unregister_client(queue)
+
+    return StreamingResponse(
+        event_generator(),
+        media_type="text/event-stream"
+    )

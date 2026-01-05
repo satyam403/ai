@@ -2,9 +2,7 @@ from pydantic import BaseModel, EmailStr, Field, validator
 from typing import Optional
 
 
-# =========================
-# SIGNUP SCHEMA
-# =========================
+
 class SignupRequest(BaseModel):
     """
     Signup request schema
@@ -27,25 +25,17 @@ class SignupRequest(BaseModel):
         return value
 
 
-# =========================
-# LOGIN SCHEMA
-# =========================
+
 class LoginRequest(BaseModel):
     email: EmailStr
     password: str
 
 
-# =========================
-# TOKEN RESPONSE SCHEMA
-# =========================
+
 class TokenResponse(BaseModel):
     access_token: str
     token_type: str = "bearer"
 
-
-# =========================
-# AUTH / ME RESPONSE
-# =========================
 class AuthUserResponse(BaseModel):
     name: str
     role: str

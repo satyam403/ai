@@ -15,11 +15,12 @@ def format_duration(seconds: int) -> str:
     return f"{minutes}m"
 
 @router.get("/phone-usage")
-async def get_phone_usage(date: str | None = None, db = Depends(get_database)):
+async def get_phone_usage(date: str | None = None, db=Depends(get_database)):
+
     query_date = (
-        datetime.fromisoformat(date)
+        date
         if date
-        else datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+        else datetime.utcnow().strftime("%Y-%m-%d")
     )
 
     records = await db.phone_usage.find(
@@ -30,36 +31,40 @@ async def get_phone_usage(date: str | None = None, db = Depends(get_database)):
 
     for record in records:
         employee = await db.employees.find_one(
-            {"_id": record["employee_id"]}
+            {"employee_id": record["employee_id"]}
         )
         if not employee:
             continue
-
-        violations = record.get("violations", [])
 
         result.append({
             "id": str(record["_id"]),
             "name": employee["name"],
             "department": employee["department"],
-            "timeline": build_timeline(violations),
-            "totalTime": format_duration(
-                record.get("total_duration", 0)
-            ),
-            "incidents": record.get("violation_count", 0)
+            "timeline": [],
+            "totalTime": format_duration(record.get("count", 0) * 60),
+            "incidents": record.get("count", 0)
         })
 
     return result
+
 @router.get("/phone-usage/summary")
-async def phone_usage_summary(db = Depends(get_database)):
+async def phone_usage_summary(db=Depends(get_database)):
+
     records = await db.phone_usage.find({}).to_list(1000)
 
-    total_time = sum(r.get("total_duration", 0) for r in records)
-    total_incidents = sum(r.get("violation_count", 0) for r in records)
+    total_incidents = sum(r.get("count", 0) for r in records)
+
+    # 1 incident ≈ 1 minute assumption
+    total_time_seconds = total_incidents * 60
+
+    avg_time = (
+        total_time_seconds // max(len(records), 1)
+    )
 
     return [
         {
             "title": "Total Usage",
-            "value": format_duration(total_time),
+            "value": format_duration(total_time_seconds),
             "icon": "clock",
             "color": "text-warning"
         },
@@ -71,9 +76,7 @@ async def phone_usage_summary(db = Depends(get_database)):
         },
         {
             "title": "Avg Usage",
-            "value": format_duration(
-                total_time // max(len(records), 1)
-            ),
+            "value": format_duration(avg_time),
             "icon": "trending",
             "color": "text-primary"
         },

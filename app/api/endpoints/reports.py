@@ -17,7 +17,7 @@ async def get_attendance_trends(
     pipeline = [
         {
             "$match": {
-                "date": {"$gte": start_date, "$lte": end_date}
+                "date": {"$gte": start_date.strftime("%Y-%m-%d"), "$lte": end_date.strftime("%Y-%m-%d")}
             }
         },
         {
@@ -95,7 +95,7 @@ async def get_time_spent_report(
     pipeline = [
         {
             "$match": {
-                "date": {"$gte": start_date, "$lte": end_date}
+                "date": {"$gte": start_date.strftime("%Y-%m-%d"), "$lte": end_date.strftime("%Y-%m-%d")}
             }
         },
         {
@@ -129,7 +129,7 @@ async def get_time_spent_report(
     pipeline = [
         {
             "$match": {
-                "date": {"$gte": start_date, "$lte": end_date}
+                "date": {"$gte": start_date.strftime("%Y-%m-%d"), "$lte": end_date.strftime("%Y-%m-%d")}
             }
         },
         {
