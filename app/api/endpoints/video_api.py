@@ -18,8 +18,15 @@ from fastapi.responses import StreamingResponse, JSONResponse
 # ================= CONFIG =================
 
 CAMERAS = {
-    1: "rtsp://user:pass@192.168.1.58:554/h264Preview_01_main",
+    1: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_01_sub",
+    2: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_02_sub",
+    3: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_03_sub",
+    4: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_04_sub",
+    5: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_05_sub",
+    6: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_06_sub",
+    7: "rtsp://gopi:Gopi%232121@192.168.1.58:554/h264Preview_07_sub",
 }
+
 
 FRAME_W, FRAME_H = 640, 360
 FPS = 25

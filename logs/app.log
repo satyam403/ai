@@ -1556,3 +1556,841 @@ AssertionError
 2026-01-06 04:20:30,159 - app.main - INFO - All services started
 2026-01-06 04:21:04,452 - app.main - INFO - Shutting down...
 2026-01-06 04:21:04,498 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:22:27,490 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:22:33,096 - app.main - INFO - All services started
+2026-01-06 19:29:28,444 - app.main - INFO - Shutting down...
+2026-01-06 19:29:28,481 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:29:31,371 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:29:36,920 - app.main - INFO - All services started
+2026-01-06 19:31:04,173 - app.main - INFO - Shutting down...
+2026-01-06 19:31:04,206 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:38:05,884 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:38:11,232 - app.main - INFO - All services started
+2026-01-06 19:38:15,473 - app.main - INFO - Shutting down...
+2026-01-06 19:38:15,506 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:40:00,024 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:40:05,373 - app.main - INFO - All services started
+2026-01-06 19:47:06,526 - app.main - INFO - Shutting down...
+2026-01-06 19:47:06,572 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:47:09,208 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:47:15,012 - app.main - INFO - All services started
+2026-01-06 19:47:47,200 - app.main - INFO - Shutting down...
+2026-01-06 19:47:47,341 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:47:49,521 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:47:54,942 - app.main - INFO - All services started
+2026-01-06 19:48:21,871 - app.main - INFO - Shutting down...
+2026-01-06 19:48:21,905 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:48:24,925 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:48:30,381 - app.main - INFO - All services started
+2026-01-06 19:48:37,227 - app.main - INFO - Shutting down...
+2026-01-06 19:48:37,257 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 19:52:10,092 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:52:15,886 - app.main - INFO - All services started
+2026-01-06 19:57:37,011 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 19:57:42,671 - app.main - INFO - All services started
+2026-01-06 20:00:19,878 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:00:25,603 - app.main - INFO - All services started
+2026-01-06 20:03:07,420 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:03:12,977 - app.main - INFO - All services started
+2026-01-06 20:34:43,534 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:34:49,153 - app.main - INFO - All services started
+2026-01-06 20:39:15,770 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:39:21,440 - app.main - INFO - All services started
+2026-01-06 20:42:05,206 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:42:10,715 - app.main - INFO - All services started
+2026-01-06 20:44:39,794 - app.main - INFO - Shutting down...
+2026-01-06 20:44:39,828 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 20:44:41,660 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:44:47,441 - app.main - INFO - All services started
+2026-01-06 20:45:32,406 - app.main - INFO - Shutting down...
+2026-01-06 20:45:33,910 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 20:47:38,066 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:47:43,740 - app.main - INFO - All services started
+2026-01-06 20:54:14,910 - app.main - INFO - Shutting down...
+2026-01-06 20:54:15,103 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 20:54:36,721 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 20:54:42,220 - app.main - INFO - All services started
+2026-01-06 21:04:23,299 - app.main - INFO - Shutting down...
+2026-01-06 21:04:23,488 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:11:33,867 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:11:33,867 - app.main - INFO - Stopping cam2...
+2026-01-06 21:11:38,871 - app.main - INFO - Stopping cam1...
+2026-01-06 21:11:39,106 - app.main - INFO - Stopping cam3...
+2026-01-06 21:11:39,234 - app.main - INFO - Stopping cam4...
+2026-01-06 21:11:40,328 - app.main - INFO - Stopping cam5...
+2026-01-06 21:11:40,483 - app.main - INFO - Stopping cam6...
+2026-01-06 21:11:40,653 - app.main - INFO - Stopping cam7...
+2026-01-06 21:11:40,763 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:11:43,712 - app.main - INFO - Starting AI Office Monitoring System...
+2026-01-06 21:11:45,307 - app.main - INFO - MongoDB connected
+2026-01-06 21:11:49,447 - app.main - INFO - MQTT connected
+2026-01-06 21:11:49,447 - app.main - INFO - Frigate initialized
+2026-01-06 21:11:49,448 - app.main - INFO - DeepStack initialized
+2026-01-06 21:11:49,448 - app.main - INFO - Video backend started
+2026-01-06 21:11:49,448 - app.main - INFO - Starting 7 camera engines...
+2026-01-06 21:11:49,449 - app.main - INFO - Launched thread for cam1
+2026-01-06 21:11:51,076 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:11:51,529 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 21:11:51,529 - app.main - INFO - Launched thread for cam2
+2026-01-06 21:11:53,704 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 21:11:53,704 - app.main - INFO - Launched thread for cam3
+2026-01-06 21:11:53,711 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:11:54,198 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 21:11:55,151 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 21:11:55,818 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 21:11:55,818 - app.main - INFO - Launched thread for cam4
+2026-01-06 21:11:57,375 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 21:11:57,839 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 21:11:57,855 - app.main - INFO - Launched thread for cam5
+2026-01-06 21:11:59,487 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 21:11:59,956 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 21:11:59,972 - app.main - INFO - Launched thread for cam6
+2026-01-06 21:12:01,778 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 21:12:02,079 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 21:12:02,080 - app.main - INFO - Launched thread for cam7
+2026-01-06 21:12:02,080 - app.main - INFO - All services started
+2026-01-06 21:12:03,797 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 21:15:37,961 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:15:37,996 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:15:37,996 - app.main - INFO - Stopping cam1...
+2026-01-06 21:15:38,678 - app.main - INFO - Stopping cam2...
+2026-01-06 21:15:39,599 - app.main - INFO - Stopping cam3...
+2026-01-06 21:15:40,718 - app.main - INFO - Stopping cam4...
+2026-01-06 21:15:40,845 - app.main - INFO - Stopping cam5...
+2026-01-06 21:15:41,360 - app.main - INFO - Stopping cam6...
+2026-01-06 21:15:41,622 - app.main - INFO - Stopping cam7...
+2026-01-06 21:15:41,769 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:15:41,769 - app.main - INFO - MongoDB closed
+2026-01-06 21:15:41,769 - app.main - INFO - MQTT disconnected
+2026-01-06 21:15:41,770 - app.main - INFO - Frigate closed
+2026-01-06 21:15:41,770 - app.main - INFO - DeepStack closed
+2026-01-06 21:15:41,770 - app.main - INFO - Shutdown complete
+2026-01-06 21:17:57,282 - app.main - INFO - ==================================================
+2026-01-06 21:17:57,282 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:17:57,282 - app.main - INFO - ==================================================
+2026-01-06 21:17:58,878 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:18:02,991 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:18:02,991 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:18:02,992 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:18:02,992 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:18:02,993 - app.main - INFO - ==================================================
+2026-01-06 21:18:02,993 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 21:18:02,993 - app.main - INFO - ==================================================
+2026-01-06 21:18:02,993 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 21:18:04,697 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:18:05,160 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 21:18:05,160 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 21:18:07,529 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 21:18:07,529 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 21:18:07,604 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:18:07,913 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 21:18:08,916 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 21:18:09,605 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 21:18:09,605 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 21:18:10,848 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 21:18:11,607 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 21:18:11,607 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 21:18:13,364 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 21:18:13,666 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 21:18:13,666 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 21:18:15,316 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 21:18:15,706 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 21:18:15,722 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 21:18:15,801 - app.main - INFO - ==================================================
+2026-01-06 21:18:16,140 - app.main - INFO - All services started successfully!
+2026-01-06 21:18:16,141 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:18:16,142 - app.main - INFO - ==================================================
+2026-01-06 21:18:17,432 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 21:32:02,760 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:32:02,761 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:32:02,762 - app.main - INFO - Stopping cam1...
+2026-01-06 21:32:07,764 - app.main - INFO - Stopping cam2...
+2026-01-06 21:32:12,845 - app.main - INFO - Stopping cam3...
+2026-01-06 21:32:17,860 - app.main - INFO - Stopping cam4...
+2026-01-06 21:32:22,865 - app.main - INFO - Stopping cam5...
+2026-01-06 21:32:27,878 - app.main - INFO - Stopping cam6...
+2026-01-06 21:32:30,740 - app.main - INFO - Stopping cam7...
+2026-01-06 21:32:35,783 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:32:35,784 - app.main - INFO - MongoDB closed
+2026-01-06 21:32:35,784 - app.main - INFO - MQTT disconnected
+2026-01-06 21:32:35,784 - app.main - INFO - Frigate closed
+2026-01-06 21:32:35,786 - app.main - INFO - DeepStack closed
+2026-01-06 21:32:35,786 - app.main - INFO - Shutdown complete
+2026-01-06 21:32:38,733 - app.main - INFO - ==================================================
+2026-01-06 21:32:38,733 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:32:38,734 - app.main - INFO - ==================================================
+2026-01-06 21:32:40,082 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:32:44,177 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:32:44,178 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:32:44,178 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:32:44,179 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:32:44,179 - app.main - INFO - ==================================================
+2026-01-06 21:32:44,179 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 21:32:44,180 - app.main - INFO - ==================================================
+2026-01-06 21:32:44,180 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 21:32:45,906 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:32:46,383 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 21:32:46,383 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 21:32:48,521 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:32:48,545 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 21:32:48,553 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 21:32:48,553 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 21:32:49,904 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 21:32:50,682 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 21:32:50,682 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 21:32:51,805 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 21:32:52,717 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 21:32:52,717 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 21:32:54,342 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 21:32:54,888 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 21:32:54,918 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 21:32:56,630 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 21:32:56,992 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 21:32:56,992 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 21:32:57,048 - app.main - INFO - ==================================================
+2026-01-06 21:32:57,304 - app.main - INFO - All services started successfully!
+2026-01-06 21:32:57,305 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:32:57,305 - app.main - INFO - ==================================================
+2026-01-06 21:32:58,708 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 21:43:51,425 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:43:51,454 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:43:51,454 - app.main - INFO - Stopping cam1...
+2026-01-06 21:43:52,090 - app.main - INFO - Stopping cam2...
+2026-01-06 21:43:52,743 - app.main - INFO - Stopping cam3...
+2026-01-06 21:43:57,801 - app.main - INFO - Stopping cam4...
+2026-01-06 21:43:58,826 - app.main - INFO - Stopping cam5...
+2026-01-06 21:43:59,121 - app.main - INFO - Stopping cam6...
+2026-01-06 21:43:59,230 - app.main - INFO - Stopping cam7...
+2026-01-06 21:43:59,379 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:43:59,379 - app.main - INFO - MongoDB closed
+2026-01-06 21:43:59,380 - app.main - INFO - MQTT disconnected
+2026-01-06 21:43:59,380 - app.main - INFO - Frigate closed
+2026-01-06 21:43:59,381 - app.main - INFO - DeepStack closed
+2026-01-06 21:43:59,381 - app.main - INFO - Shutdown complete
+2026-01-06 21:44:02,087 - app.main - INFO - ==================================================
+2026-01-06 21:44:02,087 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:44:02,088 - app.main - INFO - ==================================================
+2026-01-06 21:44:03,734 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:44:07,858 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:44:07,859 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:44:07,859 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:44:07,859 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:44:07,860 - app.main - INFO - ==================================================
+2026-01-06 21:44:07,860 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 21:44:07,860 - app.main - INFO - ==================================================
+2026-01-06 21:44:07,860 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 21:44:09,450 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:44:09,913 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 21:44:09,914 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 21:44:12,102 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 21:44:12,102 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 21:44:12,686 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:44:12,686 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 21:44:13,688 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 21:44:14,328 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 21:44:14,329 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 21:44:15,508 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 21:44:16,331 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 21:44:16,331 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 21:44:17,594 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 21:44:18,337 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 21:44:18,337 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 21:44:19,674 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 21:44:20,355 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 21:44:20,370 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 21:44:20,522 - app.main - INFO - ==================================================
+2026-01-06 21:44:20,784 - app.main - INFO - All services started successfully!
+2026-01-06 21:44:20,784 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:44:20,785 - app.main - INFO - ==================================================
+2026-01-06 21:44:22,160 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 21:48:51,606 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:48:51,651 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:48:51,652 - app.main - INFO - Stopping cam1...
+2026-01-06 21:48:51,667 - app.main - INFO - Stopping cam2...
+2026-01-06 21:48:56,679 - app.main - INFO - Stopping cam3...
+2026-01-06 21:48:57,906 - app.main - INFO - Stopping cam4...
+2026-01-06 21:49:02,915 - app.main - INFO - Stopping cam5...
+2026-01-06 21:49:07,920 - app.main - INFO - Stopping cam6...
+2026-01-06 21:49:12,928 - app.main - INFO - Stopping cam7...
+2026-01-06 21:49:17,973 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:49:17,974 - app.main - INFO - MongoDB closed
+2026-01-06 21:49:17,974 - app.main - INFO - MQTT disconnected
+2026-01-06 21:49:17,975 - app.main - INFO - Frigate closed
+2026-01-06 21:49:17,975 - app.main - INFO - DeepStack closed
+2026-01-06 21:49:17,976 - app.main - INFO - Shutdown complete
+2026-01-06 21:49:21,973 - app.main - INFO - ==================================================
+2026-01-06 21:49:21,973 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:49:21,974 - app.main - INFO - ==================================================
+2026-01-06 21:49:23,514 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:49:27,618 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:49:27,618 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:49:27,618 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:49:27,619 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:49:27,619 - app.main - INFO - ==================================================
+2026-01-06 21:49:27,619 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 21:49:27,620 - app.main - INFO - ==================================================
+2026-01-06 21:49:27,620 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 21:49:29,221 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:49:29,670 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 21:49:29,670 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 21:49:31,414 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:49:31,953 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 21:49:32,044 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 21:49:32,044 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 21:49:33,141 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 21:49:34,392 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 21:49:34,392 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 21:49:35,596 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 21:49:36,401 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 21:49:36,401 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 21:49:37,722 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 21:49:38,409 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 21:49:38,409 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 21:49:39,750 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 21:49:40,412 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 21:49:40,412 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 21:49:40,413 - app.main - INFO - ==================================================
+2026-01-06 21:49:40,735 - app.main - INFO - All services started successfully!
+2026-01-06 21:49:40,736 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:49:40,736 - app.main - INFO - ==================================================
+2026-01-06 21:49:41,597 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 21:53:49,388 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:53:49,389 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:53:49,390 - app.main - INFO - Stopping cam1...
+2026-01-06 21:53:53,753 - app.main - INFO - Stopping cam2...
+2026-01-06 21:53:54,844 - app.main - INFO - Stopping cam3...
+2026-01-06 21:53:55,811 - app.main - INFO - Stopping cam4...
+2026-01-06 21:53:57,781 - app.main - INFO - Stopping cam5...
+2026-01-06 21:53:59,812 - app.main - INFO - Stopping cam6...
+2026-01-06 21:54:01,996 - app.main - INFO - Stopping cam7...
+2026-01-06 21:54:03,819 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:54:03,819 - app.main - INFO - MongoDB closed
+2026-01-06 21:54:03,820 - app.main - INFO - MQTT disconnected
+2026-01-06 21:54:03,820 - app.main - INFO - Frigate closed
+2026-01-06 21:54:03,820 - app.main - INFO - DeepStack closed
+2026-01-06 21:54:03,821 - app.main - INFO - Shutdown complete
+2026-01-06 21:54:09,877 - app.main - INFO - ==================================================
+2026-01-06 21:54:09,878 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:54:09,878 - app.main - INFO - ==================================================
+2026-01-06 21:54:11,301 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:54:15,424 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:54:15,425 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:54:15,425 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:54:15,426 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:54:15,426 - app.main - INFO - ==================================================
+2026-01-06 21:54:15,426 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 21:54:15,426 - app.main - INFO - ==================================================
+2026-01-06 21:54:15,426 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 21:54:15,426 - app.main - INFO - ==================================================
+2026-01-06 21:54:15,427 - app.main - INFO - All services started successfully!
+2026-01-06 21:54:15,427 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:54:15,427 - app.main - INFO - ==================================================
+2026-01-06 21:54:17,034 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:54:18,638 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:55:12,957 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:55:12,984 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:55:12,984 - app.main - INFO - Stopping cam1...
+2026-01-06 21:55:13,034 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:55:13,035 - app.main - INFO - MongoDB closed
+2026-01-06 21:55:13,035 - app.main - INFO - MQTT disconnected
+2026-01-06 21:55:13,035 - app.main - INFO - Frigate closed
+2026-01-06 21:55:13,035 - app.main - INFO - DeepStack closed
+2026-01-06 21:55:13,036 - app.main - INFO - Shutdown complete
+2026-01-06 21:55:19,260 - app.main - INFO - ==================================================
+2026-01-06 21:55:19,260 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:55:19,260 - app.main - INFO - ==================================================
+2026-01-06 21:55:24,097 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:55:28,195 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:55:28,195 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:55:28,195 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:55:28,196 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:55:28,196 - app.main - INFO - ==================================================
+2026-01-06 21:55:28,197 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 21:55:28,197 - app.main - INFO - ==================================================
+2026-01-06 21:55:28,197 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 21:55:28,198 - app.main - INFO - ==================================================
+2026-01-06 21:55:28,198 - app.main - INFO - All services started successfully!
+2026-01-06 21:55:28,198 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:55:28,198 - app.main - INFO - ==================================================
+2026-01-06 21:55:29,805 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:55:31,276 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 21:56:28,862 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 21:56:28,862 - app.main - INFO - Stopping camera engines...
+2026-01-06 21:56:28,862 - app.main - INFO - Stopping cam1...
+2026-01-06 21:56:29,135 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 21:56:29,136 - app.main - INFO - MongoDB closed
+2026-01-06 21:56:29,136 - app.main - INFO - MQTT disconnected
+2026-01-06 21:56:29,136 - app.main - INFO - Frigate closed
+2026-01-06 21:56:29,136 - app.main - INFO - DeepStack closed
+2026-01-06 21:56:29,136 - app.main - INFO - Shutdown complete
+2026-01-06 21:56:34,382 - app.main - INFO - ==================================================
+2026-01-06 21:56:34,383 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 21:56:34,383 - app.main - INFO - ==================================================
+2026-01-06 21:56:35,793 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 21:56:39,901 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 21:56:39,901 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 21:56:39,902 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 21:56:39,902 - app.main - INFO - [OK] Video backend started
+2026-01-06 21:56:39,902 - app.main - INFO - ==================================================
+2026-01-06 21:56:39,903 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 21:56:39,903 - app.main - INFO - ==================================================
+2026-01-06 21:56:39,904 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 21:56:39,904 - app.main - INFO - ==================================================
+2026-01-06 21:56:39,904 - app.main - INFO - All services started successfully!
+2026-01-06 21:56:39,904 - app.main - INFO - System ready for monitoring...
+2026-01-06 21:56:39,905 - app.main - INFO - ==================================================
+2026-01-06 21:56:41,562 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 21:56:42,993 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 22:07:38,591 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 22:07:38,630 - app.main - INFO - Stopping camera engines...
+2026-01-06 22:07:38,630 - app.main - INFO - Stopping cam1...
+2026-01-06 22:07:38,698 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 22:07:38,698 - app.main - INFO - MongoDB closed
+2026-01-06 22:07:38,699 - app.main - INFO - MQTT disconnected
+2026-01-06 22:07:38,699 - app.main - INFO - Frigate closed
+2026-01-06 22:07:38,699 - app.main - INFO - DeepStack closed
+2026-01-06 22:07:38,699 - app.main - INFO - Shutdown complete
+2026-01-06 22:07:43,172 - app.main - INFO - ==================================================
+2026-01-06 22:07:43,172 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 22:07:43,173 - app.main - INFO - ==================================================
+2026-01-06 22:07:44,798 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 22:07:48,856 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 22:07:48,856 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 22:07:48,856 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 22:07:48,856 - app.main - INFO - [OK] Video backend started
+2026-01-06 22:07:48,857 - app.main - INFO - ==================================================
+2026-01-06 22:07:48,857 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 22:07:48,857 - app.main - INFO - ==================================================
+2026-01-06 22:07:48,858 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 22:07:48,858 - app.main - INFO - ==================================================
+2026-01-06 22:07:48,858 - app.main - INFO - All services started successfully!
+2026-01-06 22:07:48,859 - app.main - INFO - System ready for monitoring...
+2026-01-06 22:07:48,859 - app.main - INFO - ==================================================
+2026-01-06 22:07:50,596 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 22:07:52,129 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 22:09:06,916 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 22:09:06,917 - app.main - INFO - Stopping camera engines...
+2026-01-06 22:09:06,917 - app.main - INFO - Stopping cam1...
+2026-01-06 22:09:11,960 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 22:09:11,960 - app.main - INFO - MongoDB closed
+2026-01-06 22:09:11,961 - app.main - INFO - MQTT disconnected
+2026-01-06 22:09:11,962 - app.main - INFO - Frigate closed
+2026-01-06 22:09:11,962 - app.main - INFO - DeepStack closed
+2026-01-06 22:09:11,962 - app.main - INFO - Shutdown complete
+2026-01-06 22:09:18,189 - app.main - INFO - ==================================================
+2026-01-06 22:09:18,190 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 22:09:18,190 - app.main - INFO - ==================================================
+2026-01-06 22:09:19,933 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 22:09:24,031 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 22:09:24,032 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 22:09:24,033 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 22:09:24,033 - app.main - INFO - [OK] Video backend started
+2026-01-06 22:09:24,033 - app.main - INFO - ==================================================
+2026-01-06 22:09:24,034 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 22:09:24,034 - app.main - INFO - ==================================================
+2026-01-06 22:09:24,034 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 22:09:24,035 - app.main - INFO - ==================================================
+2026-01-06 22:09:24,035 - app.main - INFO - All services started successfully!
+2026-01-06 22:09:24,035 - app.main - INFO - System ready for monitoring...
+2026-01-06 22:09:24,035 - app.main - INFO - ==================================================
+2026-01-06 22:09:25,671 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 22:09:27,121 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 22:46:31,296 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 22:46:31,354 - app.main - INFO - Stopping camera engines...
+2026-01-06 22:46:31,355 - app.main - INFO - Stopping cam1...
+2026-01-06 22:46:31,413 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 22:46:31,413 - app.main - INFO - MongoDB closed
+2026-01-06 22:46:31,413 - app.main - INFO - MQTT disconnected
+2026-01-06 22:46:31,414 - app.main - INFO - Frigate closed
+2026-01-06 22:46:31,414 - app.main - INFO - DeepStack closed
+2026-01-06 22:46:31,414 - app.main - INFO - Shutdown complete
+2026-01-06 22:46:36,898 - app.main - INFO - ==================================================
+2026-01-06 22:46:36,899 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 22:46:36,899 - app.main - INFO - ==================================================
+2026-01-06 22:46:38,660 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 22:46:42,746 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 22:46:42,747 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 22:46:42,747 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 22:46:42,748 - app.main - INFO - [OK] Video backend started
+2026-01-06 22:46:42,748 - app.main - INFO - ==================================================
+2026-01-06 22:46:42,748 - app.main - INFO - Starting 1 Camera Engines...
+2026-01-06 22:46:42,748 - app.main - INFO - ==================================================
+2026-01-06 22:46:42,748 - app.main - INFO - [1/1] Launched cam1
+2026-01-06 22:46:42,749 - app.main - INFO - ==================================================
+2026-01-06 22:46:42,749 - app.main - INFO - All services started successfully!
+2026-01-06 22:46:42,749 - app.main - INFO - System ready for monitoring...
+2026-01-06 22:46:42,749 - app.main - INFO - ==================================================
+2026-01-06 22:46:44,359 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 22:46:45,838 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 22:58:36,187 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 22:58:36,213 - app.main - INFO - Stopping camera engines...
+2026-01-06 22:58:36,213 - app.main - INFO - Stopping cam1...
+2026-01-06 22:58:36,280 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 22:58:36,280 - app.main - INFO - MongoDB closed
+2026-01-06 22:58:36,280 - app.main - INFO - MQTT disconnected
+2026-01-06 22:58:36,281 - app.main - INFO - Frigate closed
+2026-01-06 22:58:36,281 - app.main - INFO - DeepStack closed
+2026-01-06 22:58:36,281 - app.main - INFO - Shutdown complete
+2026-01-06 22:58:41,499 - app.main - INFO - ==================================================
+2026-01-06 22:58:41,499 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 22:58:41,499 - app.main - INFO - ==================================================
+2026-01-06 22:58:42,955 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 22:58:47,059 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 22:58:47,060 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 22:58:47,060 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 22:58:47,061 - app.main - INFO - [OK] Video backend started
+2026-01-06 22:58:47,061 - app.main - INFO - ==================================================
+2026-01-06 22:58:47,061 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 22:58:47,061 - app.main - INFO - ==================================================
+2026-01-06 22:58:47,061 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 22:58:48,663 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 22:58:49,130 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 22:58:49,130 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 22:58:51,166 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 22:58:51,365 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 22:58:51,368 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 22:58:51,368 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 22:58:52,725 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 22:58:53,496 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 22:58:53,496 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 22:58:54,765 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 22:58:55,524 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 22:58:55,539 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 22:58:57,301 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 22:58:57,659 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 22:58:57,659 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 22:58:59,175 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 22:58:59,697 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 22:58:59,743 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 22:58:59,769 - app.main - INFO - ==================================================
+2026-01-06 22:58:59,823 - app.main - INFO - All services started successfully!
+2026-01-06 22:59:00,094 - app.main - INFO - System ready for monitoring...
+2026-01-06 22:59:00,094 - app.main - INFO - ==================================================
+2026-01-06 22:59:01,282 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 23:04:07,963 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:04:07,964 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:04:07,965 - app.main - INFO - Stopping cam1...
+2026-01-06 23:04:08,817 - app.main - INFO - Stopping cam2...
+2026-01-06 23:04:09,108 - app.main - INFO - Stopping cam3...
+2026-01-06 23:04:09,619 - app.main - INFO - Stopping cam4...
+2026-01-06 23:04:09,943 - app.main - INFO - Stopping cam5...
+2026-01-06 23:04:10,188 - app.main - INFO - Stopping cam6...
+2026-01-06 23:04:10,504 - app.main - INFO - Stopping cam7...
+2026-01-06 23:04:10,653 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:04:10,653 - app.main - INFO - MongoDB closed
+2026-01-06 23:04:10,653 - app.main - INFO - MQTT disconnected
+2026-01-06 23:04:10,653 - app.main - INFO - Frigate closed
+2026-01-06 23:04:10,654 - app.main - INFO - DeepStack closed
+2026-01-06 23:04:10,654 - app.main - INFO - Shutdown complete
+2026-01-06 23:04:16,068 - app.main - INFO - ==================================================
+2026-01-06 23:04:16,068 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:04:16,069 - app.main - INFO - ==================================================
+2026-01-06 23:04:17,572 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:04:21,687 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:04:21,688 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:04:21,688 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:04:21,690 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:04:21,690 - app.main - INFO - ==================================================
+2026-01-06 23:04:21,690 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:04:21,690 - app.main - INFO - ==================================================
+2026-01-06 23:04:21,691 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:04:23,309 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 23:04:23,763 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 23:04:23,763 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:04:25,713 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 23:04:25,883 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 23:04:25,883 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 23:04:26,445 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 23:04:27,440 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 23:04:28,011 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 23:04:28,011 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 23:04:29,191 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 23:04:30,014 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 23:04:30,014 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 23:04:31,539 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 23:04:32,018 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 23:04:32,018 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 23:04:33,500 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 23:04:34,040 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 23:04:34,055 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 23:04:34,208 - app.main - INFO - ==================================================
+2026-01-06 23:04:34,485 - app.main - INFO - All services started successfully!
+2026-01-06 23:04:34,485 - app.main - INFO - System ready for monitoring...
+2026-01-06 23:04:34,486 - app.main - INFO - ==================================================
+2026-01-06 23:04:35,857 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 23:07:17,948 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:07:17,976 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:07:17,977 - app.main - INFO - Stopping cam1...
+2026-01-06 23:07:18,369 - app.main - INFO - Stopping cam2...
+2026-01-06 23:07:18,821 - app.main - INFO - Stopping cam3...
+2026-01-06 23:07:19,444 - app.main - INFO - Stopping cam4...
+2026-01-06 23:07:19,584 - app.main - INFO - Stopping cam5...
+2026-01-06 23:07:19,738 - app.main - INFO - Stopping cam6...
+2026-01-06 23:07:20,017 - app.main - INFO - Stopping cam7...
+2026-01-06 23:07:20,157 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:07:20,157 - app.main - INFO - MongoDB closed
+2026-01-06 23:07:20,158 - app.main - INFO - MQTT disconnected
+2026-01-06 23:07:20,158 - app.main - INFO - Frigate closed
+2026-01-06 23:07:20,158 - app.main - INFO - DeepStack closed
+2026-01-06 23:07:20,158 - app.main - INFO - Shutdown complete
+2026-01-06 23:07:35,109 - app.main - INFO - ==================================================
+2026-01-06 23:07:35,109 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:07:35,109 - app.main - INFO - ==================================================
+2026-01-06 23:07:36,562 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:07:40,644 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:07:40,645 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:07:40,645 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:07:40,646 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:07:40,646 - app.main - INFO - ==================================================
+2026-01-06 23:07:40,646 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:07:40,647 - app.main - INFO - ==================================================
+2026-01-06 23:07:40,647 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:07:42,230 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 23:07:42,672 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 23:07:42,672 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:07:45,001 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 23:07:45,001 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 23:07:45,005 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 23:07:45,443 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 23:07:46,333 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 23:07:47,005 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 23:07:47,006 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 23:07:48,126 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 23:07:49,010 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 23:07:49,010 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 23:07:50,502 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 23:07:51,062 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 23:07:51,078 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 23:07:52,811 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 23:07:53,183 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 23:07:53,199 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 23:07:53,593 - app.main - INFO - ==================================================
+2026-01-06 23:07:53,594 - app.main - INFO - All services started successfully!
+2026-01-06 23:07:53,594 - app.main - INFO - System ready for monitoring...
+2026-01-06 23:07:53,594 - app.main - INFO - ==================================================
+2026-01-06 23:07:54,840 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 23:22:12,510 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:22:12,517 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:22:12,517 - app.main - INFO - Stopping cam1...
+2026-01-06 23:22:13,398 - app.main - INFO - Stopping cam2...
+2026-01-06 23:22:13,523 - app.main - INFO - Stopping cam3...
+2026-01-06 23:22:13,930 - app.main - INFO - Stopping cam4...
+2026-01-06 23:22:14,410 - app.main - INFO - Stopping cam5...
+2026-01-06 23:22:14,535 - app.main - INFO - Stopping cam6...
+2026-01-06 23:22:14,720 - app.main - INFO - Stopping cam7...
+2026-01-06 23:22:14,846 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:22:14,846 - app.main - INFO - MongoDB closed
+2026-01-06 23:22:14,847 - app.main - INFO - MQTT disconnected
+2026-01-06 23:22:14,847 - app.main - INFO - Frigate closed
+2026-01-06 23:22:14,847 - app.main - INFO - DeepStack closed
+2026-01-06 23:22:14,847 - app.main - INFO - Shutdown complete
+2026-01-06 23:23:12,112 - app.main - INFO - ==================================================
+2026-01-06 23:23:12,112 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:23:12,112 - app.main - INFO - ==================================================
+2026-01-06 23:23:13,586 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:23:17,712 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:23:17,712 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:23:17,712 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:23:17,713 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:23:17,714 - app.main - INFO - ==================================================
+2026-01-06 23:23:17,714 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:23:17,714 - app.main - INFO - ==================================================
+2026-01-06 23:23:17,715 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:23:19,345 - app.main - ERROR - [AIEngine] Failed to start cam1: No module named 'gi'
+2026-01-06 23:23:19,717 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:23:19,721 - app.main - ERROR - [AIEngine] Failed to start cam2: No module named 'gi'
+2026-01-06 23:23:21,720 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 23:23:21,726 - app.main - ERROR - [AIEngine] Failed to start cam3: No module named 'gi'
+2026-01-06 23:23:23,724 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 23:23:23,728 - app.main - ERROR - [AIEngine] Failed to start cam4: No module named 'gi'
+2026-01-06 23:23:25,726 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 23:23:25,731 - app.main - ERROR - [AIEngine] Failed to start cam5: No module named 'gi'
+2026-01-06 23:23:27,728 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 23:23:27,729 - app.main - ERROR - [AIEngine] Failed to start cam6: No module named 'gi'
+2026-01-06 23:23:29,729 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 23:23:29,729 - app.main - INFO - ==================================================
+2026-01-06 23:23:29,730 - app.main - INFO - All services started successfully!
+2026-01-06 23:23:29,730 - app.main - INFO - System ready for monitoring...
+2026-01-06 23:23:29,730 - app.main - INFO - ==================================================
+2026-01-06 23:23:29,731 - app.main - ERROR - [AIEngine] Failed to start cam7: No module named 'gi'
+2026-01-06 23:23:55,593 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:23:55,594 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:23:55,627 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:23:55,628 - app.main - INFO - MongoDB closed
+2026-01-06 23:23:55,628 - app.main - INFO - MQTT disconnected
+2026-01-06 23:23:55,628 - app.main - INFO - Frigate closed
+2026-01-06 23:23:55,629 - app.main - INFO - DeepStack closed
+2026-01-06 23:23:55,629 - app.main - INFO - Shutdown complete
+2026-01-06 23:49:19,193 - app.main - INFO - ==================================================
+2026-01-06 23:49:19,193 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:49:19,193 - app.main - INFO - ==================================================
+2026-01-06 23:49:20,670 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:49:24,772 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:49:24,773 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:49:24,773 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:49:24,773 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:49:24,773 - app.main - INFO - ==================================================
+2026-01-06 23:49:24,774 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:49:24,774 - app.main - INFO - ==================================================
+2026-01-06 23:49:24,774 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:49:26,417 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-06 23:49:26,859 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-06 23:49:26,859 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:49:28,870 - app.main - INFO - [AIEngine] Started cam1
+2026-01-06 23:49:29,168 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-06 23:49:29,168 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 23:49:29,182 - app.main - INFO - [AIEngine] Started cam2
+2026-01-06 23:49:30,590 - app.main - INFO - [AIEngine] Started cam3
+2026-01-06 23:49:31,298 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-06 23:49:31,298 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 23:49:32,620 - app.main - INFO - [AIEngine] Started cam4
+2026-01-06 23:49:33,302 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-06 23:49:33,302 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 23:49:34,533 - app.main - INFO - [AIEngine] Started cam5
+2026-01-06 23:49:35,306 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-06 23:49:35,306 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 23:49:36,671 - app.main - INFO - [AIEngine] Started cam6
+2026-01-06 23:49:37,311 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-06 23:49:37,311 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 23:49:37,313 - app.main - INFO - ==================================================
+2026-01-06 23:49:37,373 - app.main - INFO - All services started successfully!
+2026-01-06 23:49:37,627 - app.main - INFO - System ready for monitoring...
+2026-01-06 23:49:37,627 - app.main - INFO - ==================================================
+2026-01-06 23:49:38,710 - app.main - INFO - [AIEngine] Started cam7
+2026-01-06 23:50:00,122 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:50:00,123 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:50:00,124 - app.main - INFO - Stopping cam1...
+2026-01-06 23:50:00,126 - app.main - INFO - Stopping cam2...
+2026-01-06 23:50:00,137 - app.main - INFO - Stopping cam3...
+2026-01-06 23:50:00,138 - app.main - INFO - Stopping cam4...
+2026-01-06 23:50:00,146 - app.main - INFO - Stopping cam5...
+2026-01-06 23:50:00,147 - app.main - INFO - Stopping cam6...
+2026-01-06 23:50:00,148 - app.main - INFO - Stopping cam7...
+2026-01-06 23:50:00,188 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:50:00,188 - app.main - INFO - MongoDB closed
+2026-01-06 23:50:00,188 - app.main - INFO - MQTT disconnected
+2026-01-06 23:50:00,188 - app.main - INFO - Frigate closed
+2026-01-06 23:50:00,189 - app.main - INFO - DeepStack closed
+2026-01-06 23:50:00,189 - app.main - INFO - Shutdown complete
+2026-01-06 23:52:37,699 - app.main - INFO - ==================================================
+2026-01-06 23:52:37,700 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:52:37,700 - app.main - INFO - ==================================================
+2026-01-06 23:52:39,029 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:52:43,164 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:52:43,164 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:52:43,165 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:52:43,166 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:52:43,167 - app.main - INFO - ==================================================
+2026-01-06 23:52:43,167 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:52:43,167 - app.main - INFO - ==================================================
+2026-01-06 23:52:43,167 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:52:44,755 - app.main - ERROR - [AIEngine] Failed to start cam1: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:45,169 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:52:45,174 - app.main - ERROR - [AIEngine] Failed to start cam2: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:47,173 - app.main - INFO - [3/7] Launched cam3
+2026-01-06 23:52:47,176 - app.main - ERROR - [AIEngine] Failed to start cam3: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:49,175 - app.main - INFO - [4/7] Launched cam4
+2026-01-06 23:52:49,176 - app.main - ERROR - [AIEngine] Failed to start cam4: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:51,176 - app.main - INFO - [5/7] Launched cam5
+2026-01-06 23:52:51,178 - app.main - ERROR - [AIEngine] Failed to start cam5: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:53,180 - app.main - INFO - [6/7] Launched cam6
+2026-01-06 23:52:53,182 - app.main - ERROR - [AIEngine] Failed to start cam6: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:55,182 - app.main - INFO - [7/7] Launched cam7
+2026-01-06 23:52:55,182 - app.main - INFO - ==================================================
+2026-01-06 23:52:55,182 - app.main - INFO - All services started successfully!
+2026-01-06 23:52:55,183 - app.main - ERROR - [AIEngine] Failed to start cam7: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:52:55,183 - app.main - INFO - System ready for monitoring...
+2026-01-06 23:52:55,183 - app.main - INFO - ==================================================
+2026-01-06 23:57:55,450 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-06 23:57:55,451 - app.main - INFO - Stopping camera engines...
+2026-01-06 23:57:55,498 - app.config.database - INFO - MongoDB connection closed
+2026-01-06 23:57:55,498 - app.main - INFO - MongoDB closed
+2026-01-06 23:57:55,498 - app.main - INFO - MQTT disconnected
+2026-01-06 23:57:55,499 - app.main - INFO - Frigate closed
+2026-01-06 23:57:55,499 - app.main - INFO - DeepStack closed
+2026-01-06 23:57:55,499 - app.main - INFO - Shutdown complete
+2026-01-06 23:59:50,577 - app.main - INFO - ==================================================
+2026-01-06 23:59:50,577 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-06 23:59:50,577 - app.main - INFO - ==================================================
+2026-01-06 23:59:52,061 - app.main - INFO - [OK] MongoDB connected
+2026-01-06 23:59:56,162 - app.main - INFO - [SKIP] MQTT not available (continuing without it)
+2026-01-06 23:59:56,162 - app.main - INFO - [OK] Frigate initialized
+2026-01-06 23:59:56,162 - app.main - INFO - [OK] DeepStack initialized
+2026-01-06 23:59:56,163 - app.main - INFO - [OK] Video backend started
+2026-01-06 23:59:56,163 - app.main - INFO - ==================================================
+2026-01-06 23:59:56,163 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-06 23:59:56,163 - app.main - INFO - ==================================================
+2026-01-06 23:59:56,164 - app.main - INFO - [1/7] Launched cam1
+2026-01-06 23:59:57,773 - app.main - ERROR - [AIEngine] Failed to start cam1: No module named 'app.ai_engine.gst_camera'
+2026-01-06 23:59:58,164 - app.main - INFO - [2/7] Launched cam2
+2026-01-06 23:59:58,165 - app.main - ERROR - [AIEngine] Failed to start cam2: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:00,165 - app.main - INFO - [3/7] Launched cam3
+2026-01-07 00:00:00,166 - app.main - ERROR - [AIEngine] Failed to start cam3: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:02,166 - app.main - INFO - [4/7] Launched cam4
+2026-01-07 00:00:02,167 - app.main - ERROR - [AIEngine] Failed to start cam4: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:04,168 - app.main - INFO - [5/7] Launched cam5
+2026-01-07 00:00:04,169 - app.main - ERROR - [AIEngine] Failed to start cam5: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:06,170 - app.main - INFO - [6/7] Launched cam6
+2026-01-07 00:00:06,171 - app.main - ERROR - [AIEngine] Failed to start cam6: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:08,172 - app.main - INFO - [7/7] Launched cam7
+2026-01-07 00:00:08,173 - app.main - INFO - ==================================================
+2026-01-07 00:00:08,174 - app.main - INFO - All services started successfully!
+2026-01-07 00:00:08,175 - app.main - ERROR - [AIEngine] Failed to start cam7: No module named 'app.ai_engine.gst_camera'
+2026-01-07 00:00:08,175 - app.main - INFO - System ready for monitoring...
+2026-01-07 00:00:08,177 - app.main - INFO - ==================================================
+2026-01-07 00:00:28,703 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-07 00:00:28,703 - app.main - INFO - Stopping camera engines...
+2026-01-07 00:00:28,735 - app.config.database - INFO - MongoDB connection closed
+2026-01-07 00:00:28,735 - app.main - INFO - MongoDB closed
+2026-01-07 00:00:28,736 - app.main - INFO - MQTT disconnected
+2026-01-07 00:00:28,736 - app.main - INFO - Frigate closed
+2026-01-07 00:00:28,736 - app.main - INFO - DeepStack closed
+2026-01-07 00:00:28,736 - app.main - INFO - Shutdown complete
+2026-01-07 00:06:55,651 - app.main - INFO - ==================================================
+2026-01-07 00:06:55,651 - app.main - INFO - AI Office Monitoring System Starting...
+2026-01-07 00:06:55,651 - app.main - INFO - ==================================================
+2026-01-07 00:06:57,100 - app.main - INFO - [OK] MongoDB connected
+2026-01-07 00:06:57,100 - app.main - INFO - [OK] Video backend started
+2026-01-07 00:06:57,100 - app.main - INFO - ==================================================
+2026-01-07 00:06:57,101 - app.main - INFO - Starting 7 Camera Engines...
+2026-01-07 00:06:57,101 - app.main - INFO - ==================================================
+2026-01-07 00:06:57,101 - app.main - INFO - [1/7] Launched cam1
+2026-01-07 00:06:58,653 - app.main - INFO - [AIEngine] Initializing cam1
+2026-01-07 00:06:59,102 - app.main - INFO - [AIEngine] Initializing cam2
+2026-01-07 00:06:59,102 - app.main - INFO - [2/7] Launched cam2
+2026-01-07 00:07:01,319 - app.main - INFO - [AIEngine] Initializing cam3
+2026-01-07 00:07:01,319 - app.main - INFO - [AIEngine] Started cam1
+2026-01-07 00:07:01,802 - app.main - INFO - [3/7] Launched cam3
+2026-01-07 00:07:01,814 - app.main - INFO - [AIEngine] Started cam2
+2026-01-07 00:07:02,767 - app.main - INFO - [AIEngine] Started cam3
+2026-01-07 00:07:03,813 - app.main - INFO - [AIEngine] Initializing cam4
+2026-01-07 00:07:03,813 - app.main - INFO - [4/7] Launched cam4
+2026-01-07 00:07:05,181 - app.main - INFO - [AIEngine] Started cam4
+2026-01-07 00:07:05,815 - app.main - INFO - [AIEngine] Initializing cam5
+2026-01-07 00:07:05,815 - app.main - INFO - [5/7] Launched cam5
+2026-01-07 00:07:07,009 - app.main - INFO - [AIEngine] Started cam5
+2026-01-07 00:07:07,816 - app.main - INFO - [AIEngine] Initializing cam6
+2026-01-07 00:07:07,816 - app.main - INFO - [6/7] Launched cam6
+2026-01-07 00:07:09,172 - app.main - INFO - [AIEngine] Started cam6
+2026-01-07 00:07:09,816 - app.main - INFO - [AIEngine] Initializing cam7
+2026-01-07 00:07:09,816 - app.main - INFO - [7/7] Launched cam7
+2026-01-07 00:07:09,817 - app.main - INFO - ==================================================
+2026-01-07 00:07:10,150 - app.main - INFO - All services started successfully!
+2026-01-07 00:07:10,151 - app.main - INFO - System ready for monitoring...
+2026-01-07 00:07:10,152 - app.main - INFO - ==================================================
+2026-01-07 00:07:11,135 - app.main - INFO - [AIEngine] Started cam7
+2026-01-07 00:09:00,353 - app.main - INFO - Shutting down AI Office Monitoring System...
+2026-01-07 00:09:00,353 - app.main - INFO - Stopping camera engines...
+2026-01-07 00:09:00,354 - app.main - INFO - Stopping cam1...
+2026-01-07 00:09:00,360 - app.main - INFO - Stopping cam2...
+2026-01-07 00:09:00,367 - app.main - INFO - Stopping cam3...
+2026-01-07 00:09:00,388 - app.main - INFO - Stopping cam4...
+2026-01-07 00:09:00,398 - app.main - INFO - Stopping cam5...
+2026-01-07 00:09:00,409 - app.main - INFO - Stopping cam6...
+2026-01-07 00:09:00,418 - app.main - INFO - Stopping cam7...
+2026-01-07 00:09:00,463 - app.config.database - INFO - MongoDB connection closed
+2026-01-07 00:09:00,464 - app.main - INFO - MongoDB closed
+2026-01-07 00:09:00,464 - app.main - INFO - MQTT disconnected
+2026-01-07 00:09:00,464 - app.main - INFO - Frigate closed
+2026-01-07 00:09:00,464 - app.main - INFO - DeepStack closed
+2026-01-07 00:09:00,464 - app.main - INFO - Shutdown complete

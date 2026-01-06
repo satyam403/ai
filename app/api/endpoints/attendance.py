@@ -1,16 +1,17 @@
-from fastapi import APIRouter, Depends,Query
+from fastapi import APIRouter, Depends, Query
 from typing import Optional
 from datetime import datetime, timedelta
 from motor.motor_asyncio import AsyncIOMotorDatabase
-from app.core.live_stream import broadcast
-
-from typing import Optional
 
 from ...config.database import get_database
+from app.core.live_stream import broadcast
 
-router = APIRouter()
+router = APIRouter(prefix="/dashboard", tags=["Dashboard"])
 
 
+# --------------------------------------------------
+# 🔧 HELPERS
+# --------------------------------------------------
 def format_duration(seconds: int) -> str:
     hours = seconds // 3600
     minutes = (seconds % 3600) // 60
@@ -18,27 +19,29 @@ def format_duration(seconds: int) -> str:
 
 
 def format_time(dt: Optional[datetime]) -> Optional[str]:
-    if not dt:
-        return None
-    return dt.strftime("%I:%M %p")
+    return dt.strftime("%I:%M %p") if dt else None
 
 
+def today_utc():
+    return datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+
+
+# --------------------------------------------------
+# 📋 ATTENDANCE LIST (TABLE)
+# --------------------------------------------------
 @router.get("/attendance")
 async def get_attendance(
     date: Optional[str] = None,
     db: AsyncIOMotorDatabase = Depends(get_database)
 ):
-    # date parsing (same logic, untouched)
-    if date:
-        query_date = datetime.fromisoformat(date)
-    else:
-        query_date = datetime.utcnow().replace(
-            hour=0, minute=0, second=0, microsecond=0
-        )
+    query_date = (
+        datetime.fromisoformat(date)
+        if date else today_utc()
+    )
 
     records = await db.attendance.find(
         {"date": query_date}
-    ).to_list(length=1000)
+    ).to_list(1000)
 
     formatted = []
 
@@ -47,74 +50,56 @@ async def get_attendance(
             {"_id": record["employee_id"]}
         )
 
-        if employee:
-            formatted.append({
-                # ✅ frontend keys
-                "id": str(record["_id"]),
-                "name": employee["name"],
-                "department": employee["department"],
-                "entry": format_time(record.get("first_entry")),
-                "exit": format_time(record.get("last_exit")),
-                "duration": format_duration(
-                    record.get("total_duration", 0)
-                ),
-                "status": record["status"],
+        if not employee:
+            continue
 
-                # 🧠 existing backend fields (extra, safe)
-                "employee": {
-                    "id": employee.get("employee_id"),
-                    "photo": employee.get("profile_image"),
-                },
-                "date": record["date"].isoformat(),
-                "first_entry": record.get("first_entry"),
-                "last_exit": record.get("last_exit"),
-                "total_duration": record.get("total_duration", 0),
-            })
+        formatted.append({
+            "id": str(record["_id"]),
+            "name": employee["name"],
+            "department": employee["department"],
+            "entry": format_time(record.get("first_entry")),
+            "exit": format_time(record.get("last_exit")),
+            "duration": format_duration(record.get("total_duration", 0)),
+            "status": record["status"],
+            "date": record["date"].isoformat()
+        })
 
-    # ✅ RETURN ARRAY ONLY (frontend compatible)
     return formatted
-@router.get("/attendance")
-async def get_attendance_trends(
+
+
+# --------------------------------------------------
+# 📈 ATTENDANCE TRENDS (CHART)
+# --------------------------------------------------
+@router.get("/attendance-trends")
+async def attendance_trends(
     days: int = Query(7, ge=1, le=30),
-    db = Depends(get_database)
+    db: AsyncIOMotorDatabase = Depends(get_database)
 ):
-    end_date = datetime.utcnow().replace(
-        hour=0, minute=0, second=0, microsecond=0
-    )
-    start_date = end_date - timedelta(days=days - 1)
+    end = today_utc()
+    start = end - timedelta(days=days - 1)
 
     pipeline = [
         {
             "$match": {
-    "date": {
-        "$gte": start_date.strftime("%Y-%m-%d"),
-        "$lte": end_date.strftime("%Y-%m-%d")
-    }
-}
-
+                "date": {"$gte": start, "$lte": end}
+            }
         },
         {
             "$group": {
                 "_id": "$date",
-
-                # PRESENT + HALF DAY
                 "present": {
                     "$sum": {
                         "$cond": [
                             {"$in": ["$status", ["present", "half_day"]]},
-                            1,
-                            0
+                            1, 0
                         ]
                     }
                 },
-
-                # ABSENT
                 "absent": {
                     "$sum": {
                         "$cond": [
                             {"$eq": ["$status", "absent"]},
-                            1,
-                            0
+                            1, 0
                         ]
                     }
                 }
@@ -127,7 +112,7 @@ async def get_attendance_trends(
 
     return [
         {
-            "day": r["_id"].strftime("%a"),   # Mon, Tue, Wed
+            "day": r["_id"].strftime("%a"),
             "present": r["present"],
             "absent": r["absent"]
         }
@@ -136,61 +121,51 @@ async def get_attendance_trends(
 
 
 # --------------------------------------------------
-# 📌 DASHBOARD SUMMARY (TODAY)
+# 📊 DASHBOARD SUMMARY
 # --------------------------------------------------
 @router.get("/summary")
-async def get_reports_summary(db = Depends(get_database)):
-    today = datetime.utcnow().replace(
-        hour=0, minute=0, second=0, microsecond=0
-    )
+async def dashboard_summary(
+    db: AsyncIOMotorDatabase = Depends(get_database)
+):
+    today = today_utc()
 
-    total_employees = await db.employees.count_documents(
-        {"status": "active"}
-    )
-
-    present_today = await db.attendance.count_documents({
+    total = await db.employees.count_documents({"status": "active"})
+    present = await db.attendance.count_documents({
         "date": today,
         "status": {"$in": ["present", "half_day"]}
     })
-
-    absent_today = await db.attendance.count_documents({
+    absent = await db.attendance.count_documents({
         "date": today,
         "status": "absent"
     })
 
-    await broadcast("attendance", {
-        "summary": summary_data
-    })
-
-    return {
-        "totalEmployees": total_employees,
-        "presentToday": present_today,
-        "absentToday": absent_today
+    summary = {
+        "totalEmployees": total,
+        "presentToday": present,
+        "absentToday": absent
     }
 
+    await broadcast("attendance", {"summary": summary})
+
+    return summary
+
 
 # --------------------------------------------------
-# ⏱️ TIME SPENT REPORT (HOURS PER DAY)
+# ⏱️ TIME SPENT REPORT
 # --------------------------------------------------
 @router.get("/time-spent")
-async def get_time_spent_report(
+async def time_spent(
     days: int = Query(7, ge=1, le=30),
-    db = Depends(get_database)
+    db: AsyncIOMotorDatabase = Depends(get_database)
 ):
-    end_date = datetime.utcnow().replace(
-        hour=0, minute=0, second=0, microsecond=0
-    )
-    start_date = end_date - timedelta(days=days - 1)
+    end = today_utc()
+    start = end - timedelta(days=days - 1)
 
     pipeline = [
         {
             "$match": {
-    "date": {
-        "$gte": start_date.strftime("%Y-%m-%d"),
-        "$lte": end_date.strftime("%Y-%m-%d")
-    }
-}
-
+                "date": {"$gte": start, "$lte": end}
+            }
         },
         {
             "$group": {
@@ -213,26 +188,17 @@ async def get_time_spent_report(
 
 
 # --------------------------------------------------
-# 📷 CAMERA-WISE ACTIVITY (FROM DETECTIONS)
+# 📷 CAMERA ACTIVITY
 # --------------------------------------------------
 @router.get("/camera-activity")
-async def camera_activity_report(
+async def camera_activity(
     days: int = Query(7, ge=1, le=30),
-    db = Depends(get_database)
+    db: AsyncIOMotorDatabase = Depends(get_database)
 ):
-    end_date = datetime.utcnow()
-    start_date = end_date - timedelta(days=days)
+    since = datetime.utcnow() - timedelta(days=days)
 
     pipeline = [
-        {
-            "$match": {
-    "date": {
-        "$gte": start_date.strftime("%Y-%m-%d"),
-        "$lte": end_date.strftime("%Y-%m-%d")
-    }
-}
-
-        },
+        {"$match": {"timestamp": {"$gte": since}}},
         {
             "$group": {
                 "_id": "$camera",
@@ -245,51 +211,23 @@ async def camera_activity_report(
     records = await db.detections.aggregate(pipeline).to_list(100)
 
     return [
-        {
-            "camera": r["_id"],
-            "events": r["events"]
-        }
+        {"camera": r["_id"], "events": r["events"]}
         for r in records
     ]
 
 
 # --------------------------------------------------
-# 📱 PHONE USAGE REPORT
+# 🔴 LIVE DETECTIONS (POLLING)
 # --------------------------------------------------
-@router.get("/phone-usage")
-async def phone_usage_report(
-    employee_id: Optional[str] = None,
-    db = Depends(get_database)
-):
-    query = {}
-    if employee_id:
-        query["employee_id"] = employee_id
-
-    cursor = db.phone_usage.find(query)
-
-    results = []
-    async for doc in cursor:
-        doc["_id"] = str(doc["_id"])
-        results.append(doc)
-
-    return results
 @router.get("/detections")
 async def live_detections(
     seconds: int = Query(5, ge=1, le=30),
     camera: Optional[str] = None,
-    db = Depends(get_database)
+    db: AsyncIOMotorDatabase = Depends(get_database)
 ):
-    """
-    Live AI detections (polling based)
-    Frontend should poll every 2–3 seconds
-    """
-
     since = datetime.utcnow() - timedelta(seconds=seconds)
 
-    query = {
-        "timestamp": {"$gte": since}
-    }
-
+    query = {"timestamp": {"$gte": since}}
     if camera:
         query["camera"] = camera
 
@@ -300,17 +238,14 @@ async def live_detections(
         .limit(100)
     )
 
-    results = []
+    data = []
     async for doc in cursor:
-        results.append({
+        data.append({
             "id": str(doc["_id"]),
             "camera": doc.get("camera"),
-            "type": doc.get("type"),          # person / phone
+            "type": doc.get("type"),
             "track_id": doc.get("track_id"),
             "timestamp": doc.get("timestamp")
         })
 
-    return {
-        "count": len(results),
-        "data": results
-    }
+    return {"count": len(data), "data": data}

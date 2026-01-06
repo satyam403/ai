@@ -24,7 +24,7 @@ def format_time(dt: Optional[datetime]) -> Optional[str]:
         return None
     return dt.strftime("%I:%M %p")
 
-await broadcast("detections", detections)
+   
 
 # --------------------------------------------------
 # 📌 ATTENDANCE LIST
@@ -44,7 +44,7 @@ async def get_attendance(
     records = await db.attendance.find(
         {"date": query_date}
     ).to_list(length=1000)
-
+    await broadcast("detections", detections)
     formatted = []
 
     for record in records:

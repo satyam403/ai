@@ -19,7 +19,7 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60
 
 
-    MONGODB_URL: str = "mongodb+srv://admin_db_user:OpJ9aCK7zWhEAdUk@cluster0.cstw6my.mongodb.net/?appName=Cluster0"
+    MONGODB_URL: str = "mongodb+srv://satyam_db_user:vJTa7yetF5sdcWup@cluster0.3ctnhzj.mongodb.net/?appName=Cluster0"
     MONGODB_DB_NAME: str = "office_monitoring"
     MONGODB_MAX_POOL_SIZE: int = 50
     MONGODB_MIN_POOL_SIZE: int = 10
